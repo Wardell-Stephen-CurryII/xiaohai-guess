@@ -11,6 +11,7 @@ export interface SoupPuzzle {
   title: string
   surface: string
   answer: string
+  sources?: { label: string; url: string }[]
 }
 
 const bank = puzzles as SoupPuzzle[]

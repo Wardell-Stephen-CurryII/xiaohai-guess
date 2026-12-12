@@ -800,6 +800,1634 @@
     "answer": "魔法车票记录了送行时的最后一刻。每撕下一片就能再见一次那一刻的乘客，我同时撕出了两片。"
   },
   {
+    "id": "E101",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "迪丽热巴",
+    "surface": "大中午，她隔着老远冲我喊了一声“迪丽热巴！”我抹了把汗，咧着嘴朝她笑。她明明知道我叫什么，为什么还这么喊？",
+    "answer": "我正在太阳底下干农活。妻子站在田埂上问我“地里热吧？”听着像喊了个明星的名字。她还特意给我送来了冰水，我当然高兴。"
+  },
+  {
+    "id": "E102",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "人脸",
+    "surface": "我正低头刷手机，余光瞥见窗外贴着一张脸。那人没敲窗，也没说话。我赶紧把屏幕按灭，心想，这下完了。",
+    "answer": "我在高三的教室里，座位挨着走廊的窗户。自习时我偷偷玩手机，一抬头，正好和来巡班的班主任对上了眼。"
+  },
+  {
+    "id": "E103",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "六楼窗台",
+    "surface": "她从六楼的窗台上跳了下来，平安落地。没人接她，也没有任何缓冲。",
+    "answer": "她在最后一刻改变了主意，朝屋里跳了下去，双脚落在六楼的地板上。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 122",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L734"
+      }
+    ]
+  },
+  {
+    "id": "E104",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "照片上的一道道痕",
+    "surface": "童年的照片全是划痕。我以为是自己小时候调皮弄坏的。妈妈说，那些痕迹一条一条，都是因为有人想我。听完我哭了。",
+    "answer": "姥姥想我时，总拿出照片，用长满老茧的手一遍遍摩挲。她早已去世，照片上的划痕却把那些想念留了下来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 雪王大圣代_xuewang_dsd《划痕》",
+        "url": "https://ltda.wikidot.com/soup-195"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "E105",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "寸步不离",
+    "surface": "小强牵着最忠心的狗出门。狗始终守在他身边，这份忠心却让他丢了性命。",
+    "answer": "小强在街上心脏病发作，倒在地上。狗一心护主，不让任何陌生人靠近，想救他的人近不了身，他最终没能获救。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_031",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L739"
+      }
+    ]
+  },
+  {
+    "id": "E106",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "晚间新闻",
+    "surface": "下班前，男人还在感叹同事做的道具实在逼真。回家打开电视，新闻里刚出现一张照片，他就吓晕了。",
+    "answer": "他负责在鬼屋打烊后清扫。店里到处都是假尸体，他经过其中一具时还赞叹制作精细。新闻里失踪者的照片和那张脸一模一样，他才意识到自己刚刚见过的是真正的死者。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_053",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L981"
+      }
+    ]
+  },
+  {
+    "id": "E107",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "新鞋",
+    "surface": "小红买了一双高跟鞋。后来她穿着这双鞋去工作，竟因此丢了性命。",
+    "answer": "她在马戏团工作，任务是顶着目标站在台上，和搭档配合演出。新鞋改变了她站立时的高度，搭档仍按平日排练的习惯表演，意外让她丧命。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_001",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L409"
+      }
+    ]
+  },
+  {
+    "id": "E108",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "沙漠里的白纸",
+    "surface": "他在沙漠中发现仙人掌上钉着一张纸。纸上一个字都没有，他却看完就绝望地结束了生命。",
+    "answer": "他迷路后怀疑自己在兜圈子，特意留下了这张白纸作记号。走了许久再次看到它，他认定自己走不出去了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 46",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L278"
+      }
+    ]
+  },
+  {
+    "id": "E109",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "免费的盲盒",
+    "surface": "他特别爱拆盲盒，每次打开之前都不知道里面会有什么。他一次钱都没花，后来却被警察带走了。",
+    "answer": "他把从附近小区偷来的快递当作盲盒。吸引他的正是拆开别人的包裹前那一刻的未知。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 37",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L224"
+      }
+    ]
+  },
+  {
+    "id": "E110",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "窗里窗外",
+    "surface": "她透过窗玻璃看见一个持刀的男人。窗户根本没开，她却连报警的时间都没有就被杀了。",
+    "answer": "她看到的是玻璃上的倒影。那人早已进屋，就在她背后。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 126",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L758"
+      }
+    ]
+  },
+  {
+    "id": "E111",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "意外的观鸟地点",
+    "surface": "他爱看鸟，这次却在最不希望看到鸟的地方看见了一只。没多久他就死了。",
+    "answer": "他当时坐在飞行中的客机里。那只鸟撞进了飞机引擎，飞机失事，他也遇难了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 183",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1100"
+      }
+    ]
+  },
+  {
+    "id": "E112",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "两分钟的房间",
+    "surface": "他走进一间小屋，门在身后关上。两分钟后，他在屋内摔死了。屋里连张能踩上去的椅子都没有。",
+    "answer": "小屋是电梯轿厢。电梯出了故障，他跟着整个轿厢一起坠落。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 24",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L146"
+      }
+    ]
+  },
+  {
+    "id": "E113",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "插队的人",
+    "surface": "他在医院取药，等了半个小时还没轮到。有人挤到他前面，他正要发火，瞄了一眼那人手里的纸，又乐了。",
+    "answer": "这里排的是西药窗口。插队的人拿着中药处方，白排一场还得重新去排，他忍不住幸灾乐祸。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 8",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L50"
+      }
+    ]
+  },
+  {
+    "id": "E114",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "泡水的钥匙",
+    "surface": "每晚睡前他都锁好门，再把开门的钥匙沉到一缸凉水里。他防的是自己。",
+    "answer": "他有梦游的习惯，担心睡着后走出家门。他希望自己摸钥匙时被凉水激醒。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 20",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L122"
+      }
+    ]
+  },
+  {
+    "id": "E115",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "等到灯亮",
+    "surface": "我和一大群人亲眼看到一个熟面孔开枪，有人随即倒地。谁也没报警，我们都坐在原位，过了好久才等到灯亮，陆续离开。",
+    "answer": "我们在电影院，那个眼熟的人是常在银幕上出现的演员。大家看到的是电影里的情节，一直坐到散场亮灯才走。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《没人报警的枪声》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/cinema-witness.json"
+      },
+      {
+        "label": "Smart / LinuxBlanket《Why does nobody contact the police about the murder?》",
+        "url": "https://puzzling.stackexchange.com/questions/66008/why-does-nobody-contact-the-police-about-the-murder"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E116",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "五秒钟的路程",
+    "surface": "一片阴影从东京上空掠过。五秒后，纽约就沾上了血迹。",
+    "answer": "桌上铺着一张地图。一只苍蝇从东京的位置飞到纽约的位置，刚停下就被人拍扁了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 48",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L290"
+      }
+    ]
+  },
+  {
+    "id": "E117",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "接通就挂",
+    "surface": "男人躺在床上怎么也睡不着。他打了个电话，等对方接通，连一个字都没说就挂了。这下他能安心睡了。",
+    "answer": "隔壁邻居的鼾声吵得他睡不着。邻居被铃声叫醒去接电话，鼾声自然就停了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_013",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L541"
+      }
+    ]
+  },
+  {
+    "id": "E118",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "快要破案了",
+    "surface": "她马上就要知道杀死马里奥的凶手是谁，却睡着了。一觉醒来，潮水已经把答案带走了。",
+    "answer": "她在海滩上看一本推理小说。看到即将揭晓谜底时睡着了，书落在沙上，涨潮时被海水卷走了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 153",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L920"
+      }
+    ]
+  },
+  {
+    "id": "E119",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "几秒钟的轻松",
+    "surface": "他站上秤，按了一下墙上的按钮。门关上后，他双脚没动，秤上的数字却变小了。过了几秒，数字又恢复如初。",
+    "answer": "秤放在电梯里。他按了较低的楼层，电梯刚开始加速下降时，他压在秤上的力变小了。等电梯匀速下降，读数就恢复了。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《几秒钟的减重》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/vanishing-weight.json"
+      },
+      {
+        "label": "Quark-epoch / Quintec《Mysterious loss of weight》",
+        "url": "https://puzzling.stackexchange.com/questions/72865/mysterious-loss-of-weight"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E120",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "渔夫的一句话",
+    "surface": "多年后，男孩重回河边，和渔夫聊起这条河。听了对方一句话，他才明白当年松开的是什么。后来他结束了自己的生命。",
+    "answer": "女友当年落水，男孩跳下去救她，在急流里抓到一把自以为是水草的东西，松开后再没能救回她。渔夫说这条河从来不长水草。男孩意识到，当初抓住的是女友的头发。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_030",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L728"
+      }
+    ]
+  },
+  {
+    "id": "E121",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "没喝成的水",
+    "surface": "一位客人走进酒吧要杯水。酒保看了他一会儿，突然吓了他一大跳。客人愣了愣，诚心诚意道了谢，连水都没喝就走了。",
+    "answer": "客人一直在打嗝，想讨点水喝，好让嗝停下来。酒保看懂了他的窘境，突然亮出枪。在这个故事里，客人受惊之后恰好不再打嗝，也就用不着水了。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《枪口下的谢谢》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/thank-you-at-gunpoint.json"
+      },
+      {
+        "label": "SteamCode / Welz《Why use the gun?》",
+        "url": "https://puzzling.stackexchange.com/questions/64047/why-use-the-gun"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E122",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "客房里的哭声",
+    "surface": "半夜，酒店房里的电话把我吵醒了。一个女人在电话那头直哭，我问她怎么了，她始终没回答。第二天，前台说起上一个住客，我再也不敢回房。",
+    "answer": "上一位住客是个女人，几天前她在这间房里结束了自己的生命。夜里打来电话、只哭不说话的，正是她留下的亡魂。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_128",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1806"
+      }
+    ]
+  },
+  {
+    "id": "E123",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "半夜的巴掌",
+    "surface": "睡到半夜，他突然打了自己一下。过了一会儿，屋里飘来一股焦味，他反倒睡踏实了。",
+    "answer": "蚊子把他叮醒了。他朝身上拍了一巴掌，没打中，只好起来点蚊香。闻到的是蚊香燃烧的气味。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_004",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L35"
+      }
+    ]
+  },
+  {
+    "id": "E124",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "扔出窗外",
+    "surface": "她用力把一样东西扔出了窗外。没人把它扔回来，她还是被它击中身亡。",
+    "answer": "她扔出的是回旋镖。它在空中绕了一圈飞了回来，击中了她的头部。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 206",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1238"
+      }
+    ]
+  },
+  {
+    "id": "E125",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "醒来的那一个",
+    "surface": "屋里只有两个人。其中一人醒来，发现另一个已经死了，立刻意识到自己也很快会死去。",
+    "answer": "两人是连体双胞胎，共用维持生命所需的身体机能。另一人死亡后，醒来的这一人也无法独立存活。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 211",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1268"
+      }
+    ]
+  },
+  {
+    "id": "E126",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "裁判的一句话",
+    "surface": "两人各带一匹马来参赛。两匹马都越过终点后，奖金归后到那匹马的主人。两人磨蹭了半天，听了裁判一句话，却都翻身上马拼命往前冲。规则没变。",
+    "answer": "裁判建议他们交换坐骑。谁都盼着自己的马后到，现在骑的是对手的马，当然要让它跑得越快越好。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《越慢越好的赛马》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/last-horse.json"
+      },
+      {
+        "label": "Umur Kontacı / Rohinb97《Race of patience for the sake of love》",
+        "url": "https://puzzling.stackexchange.com/questions/3839/race-of-patience-for-the-sake-of-love"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E127",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "来得太快的丈夫",
+    "surface": "警察打电话说“在城外发现了您妻子的遗体，请您过来……”男人没等对方讲完就挂了电话。没多久他赶到了偏僻的现场，警察一见他反而起了疑心。",
+    "answer": "警察还没来得及说具体地址。消息没公开，也没人给他指路，他却准确赶到了现场。警察怀疑他事先就知道遗体在哪儿。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《没说出口的地址》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/unsaid-address.json"
+      },
+      {
+        "label": "Aggie Kidd / A.D.《How did the police know?》",
+        "url": "https://puzzling.stackexchange.com/questions/16460/how-did-the-police-know"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E128",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "排队磕头",
+    "surface": "过年时，村里一群二十多岁的年轻人排着队给三岁的孩子磕头。孩子的父母还要往外掏钱。",
+    "answer": "孩子的父母很晚才有了他，所以他年纪最小，辈分却比那些年轻人高。晚辈来拜年，父母替他发压岁钱。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 84",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L506"
+      }
+    ]
+  },
+  {
+    "id": "E129",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "好心的警告",
+    "surface": "员工劝老板别坐今天的飞机，说昨晚梦见老板会在空难中丧生。老板听完就把他辞了。",
+    "answer": "他负责守夜，昨晚正好值班。老板从这场梦里听出他在当班时睡着了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 6",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L38"
+      }
+    ]
+  },
+  {
+    "id": "E130",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "生日歌之后",
+    "surface": "生日歌刚唱完，大家和寿星开了个玩笑。众目睽睽之下，寿星死在了专门为他订做的蛋糕前。",
+    "answer": "为了撑住特别的造型，蛋糕内部装有尖硬的支撑物。几个不知情的同学把寿星的脸按进蛋糕里，造成致命伤。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 42",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L254"
+      }
+    ]
+  },
+  {
+    "id": "E131",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "宽敞的公交车",
+    "surface": "公交车上挤得转不开身。我让朋友帮我从口袋里拿一下手机。他照做后，大家立刻给我们腾出了地方。",
+    "answer": "朋友手刚伸进我的口袋，我就一把抓住他，大声问他在干什么。附近乘客误以为有小偷，赶紧往旁边躲。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 9",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L56"
+      }
+    ]
+  },
+  {
+    "id": "E132",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "同行的五个人",
+    "surface": "乡间小路上，五个男人一同赶路。突降大雨，四个人加快脚步，另一个毫无反应。五人同时抵达，赶路的四个浑身湿透，剩下那个却干干爽爽。",
+    "answer": "四个人一起抬着一口棺材。第五个人是棺中的死者，四个人走得多快，他就跟着走得多快，还有棺盖为他挡雨。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_033",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L761"
+      }
+    ]
+  },
+  {
+    "id": "E133",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "起床的最后一步",
+    "surface": "他起床穿好衣服，穿完最后一样东西，又躺回了床上，再也没起来。",
+    "answer": "他最后穿的是鞋。鞋尖里藏着一只毒蜘蛛，他把脚伸进去时被咬了，随后感到不适，躺下后中毒身亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 7",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L44"
+      }
+    ]
+  },
+  {
+    "id": "E134",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "漆黑的直播间",
+    "surface": "我躺在床上刷到一场直播，画面起初一片漆黑，接着越来越亮。看清天花板的那一刻，我的生命也到了尽头。",
+    "answer": "行凶者一边直播一边走进了我的卧室。屏幕上那片刚刚亮起来的天花板，和我抬头看到的一模一样。我无意中刷到了自己遇害的直播。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_003",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L431"
+      }
+    ]
+  },
+  {
+    "id": "E135",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "全场起立",
+    "surface": "她一走上台，台下就响起掌声。接着所有人都站起来冲她大喊。她觉得这是人生最幸福的一刻，几秒后却死了。",
+    "answer": "演出结束，女主角上台谢幕。观众看见布景开始倒塌，站起来喊她躲开。她误以为大家在欢呼，被倒下的布景砸死。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 147",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L884"
+      }
+    ]
+  },
+  {
+    "id": "E136",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "一阵铃声",
+    "surface": "电话刚响，我连来电人是谁都没看，就知道自己大概要另找工作了。",
+    "answer": "我是话剧演员，演出时严禁带手机上台。我忘了把手机留在台下，正演到一半，铃声当着观众响了起来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_041",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L849"
+      }
+    ]
+  },
+  {
+    "id": "E137",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "没有烟的火警",
+    "surface": "她独自在家时遇到危险，拼命冲门外喊着火了。她知道楼里没有一处在冒烟。",
+    "answer": "送快递的人正在威胁她。她担心直接呼救没人敢出来，喊着火是希望邻居们会赶紧开门，发现她的处境。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 43",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L260"
+      }
+    ]
+  },
+  {
+    "id": "E138",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "晚饭后走十层",
+    "surface": "一家人住在酒店十楼，白天进出都坐电梯，偏偏晚饭后一定全家走楼梯上去。父母都讨厌爬楼，却说这么做总算能早点睡了。",
+    "answer": "孩子们一吃饱就精神十足，回房还要闹很久。父母带他们一路爬上十楼，等进了房间，孩子们累得很快就睡着了。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《晚饭后的十层楼》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/bedtime-stairs.json"
+      },
+      {
+        "label": "cpj / LowIntHighCha《My strange hotel room neighbours》",
+        "url": "https://puzzling.stackexchange.com/questions/31772/my-strange-hotel-room-neighbours"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E139",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "愚公的帮手",
+    "surface": "愚公终于找到了一个愿意日日替他搬石头的帮手。山越搬越矮，愚公却被淹死了。",
+    "answer": "帮忙的是一心想填海的精卫。愚公正好能提供源源不断的石头，精卫就把山石全搬进海里。山低了，海水却涨了起来，最后洪水淹死了愚公。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《愚公之死》",
+        "url": "https://ltda.wikidot.com/soup-475"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "E140",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "拥抱陌生人",
+    "surface": "他喝醉后看见一个人，张开双臂想抱住对方，结果自己溺死了。现场从头到尾只有他一个人。",
+    "answer": "他把水里的倒影认成了一个陌生人。俯身去拥抱对方时，他栽进了河里。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 152",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L914"
+      }
+    ]
+  },
+  {
+    "id": "E141",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "第七个人",
+    "surface": "六个陌生人第一次聚在一起，怀念一位救过他们所有人的恩人。恩人还在世时，他们谁也没见过他。",
+    "answer": "那个人去世后捐出了器官。六人分别接受了他的器官移植，才有机会坐到一起向他致谢。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 46",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L278"
+      }
+    ]
+  },
+  {
+    "id": "E142",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "坠机之后",
+    "surface": "飞行员操纵的飞机撞上树，摔得粉碎。他既没跳伞，也没离开操纵飞机的位置，却连皮都没擦破。现场确实有飞机坠毁。",
+    "answer": "他一直站在地面，手里拿着遥控器。撞树的是他操纵的航模，他从来就没坐进飞机里。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《飞机坠毁，他毫发无伤》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/grounded-pilot.json"
+      },
+      {
+        "label": "stackzebra / Saeïdryl《How did the pilot survive the crash?》",
+        "url": "https://puzzling.stackexchange.com/questions/64907/how-did-the-pilot-survive-the-crash"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E143",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "没人接也好",
+    "surface": "他走着走着突然冲进电话亭，急忙拨了个号码。听筒那头一直没人接，他却心满意足地走了。",
+    "answer": "他是作曲家，路上突然想到一段旋律，怕转眼就忘，便拨了家里的电话。没人接，答录机正好启动，他把旋律哼给自己留了下来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_114",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1652"
+      }
+    ]
+  },
+  {
+    "id": "E144",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "晚饭以前",
+    "surface": "她打算在晚饭时杀死丈夫。还没做好饭，她往包里一看，最后死的却是她自己。",
+    "answer": "她准备下毒，却发现藏在包里的药片已经被儿子当作糖果吃掉了。她无法承受这个结果，绝望之下自尽。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 125",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L752"
+      }
+    ]
+  },
+  {
+    "id": "E145",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "夜半来客",
+    "surface": "住在山顶小屋的人半夜听到敲门，一开门却没见到人，便回去睡了。次日山脚发现一具尸体，警方把他带走了。",
+    "answer": "小屋门前紧挨悬崖。有人好不容易攀到门外，想敲门求救。屋主朝外开门时，门扇把来人推落山崖。所以门打开后，他什么人也没看见。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_024",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L662"
+      }
+    ]
+  },
+  {
+    "id": "E146",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "六座岛去哪了",
+    "surface": "飞行员连续两周在黎明飞过同一片海。第一次数出十七座岩石小岛，第二次只剩十一座。天气和视野差不多，她也没数错。",
+    "answer": "第一次飞过时潮位低，许多礁石露出了水面。一周后虽然还是黎明，潮水却更高，六座较低的小岛已被淹没。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《少了六座岛》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/missing-islands.json"
+      },
+      {
+        "label": "FlanMan / Weather Vane《Why did the number of islands change?》",
+        "url": "https://puzzling.stackexchange.com/questions/106050/why-did-the-number-of-islands-change"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E147",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "林间小屋",
+    "surface": "树林里突然多出了一间“小屋”。屋里七个人在同一时刻死去，屋外却连一串通往这里的脚印也没有。",
+    "answer": "所谓小屋是一截客机机舱。飞机坠入树林，七名乘客同时遇难，当然没有人步行穿过树林。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 78",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L470"
+      }
+    ]
+  },
+  {
+    "id": "E148",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "倒数到一",
+    "surface": "数字一格一格地往下跳。身旁的人越来越少，等到只剩我一个人，数字刚好变成了一，我也走了。",
+    "answer": "商场电梯正往下走，乘客在各自要去的楼层离开。我是最后一个，在一楼走出了电梯。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 98",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L590"
+      }
+    ]
+  },
+  {
+    "id": "E149",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "上山的石子",
+    "surface": "男人背着一位老妇人上山。她一路往身后扔小石子。他问清原因后，突然失声痛哭。",
+    "answer": "家中贫困，儿子打算把母亲遗弃在山里。母亲一路丢石子，怕的却是儿子独自下山时迷路。儿子听懂后羞愧难当。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 54",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L326"
+      }
+    ]
+  },
+  {
+    "id": "E150",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "雪中的抽签",
+    "surface": "一群人被大雪困住。大家举行了一次抽签，唯一被抽中的人却按照约定结束了生命。",
+    "answer": "大家已经断粮，约定抽出一人牺牲自己，让其余人靠他的遗体多撑一阵。中签的人履行了约定。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 164",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L986"
+      }
+    ]
+  },
+  {
+    "id": "E151",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "悄悄吃饭",
+    "surface": "我们正一起吃晚餐，朋友提醒我挑个隐蔽点的地方，别被发现。没多久，他就在我面前爆开了。",
+    "answer": "我们是两只正在吸血的蚊子。朋友被人发现，一巴掌拍扁了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 170",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1022"
+      }
+    ]
+  },
+  {
+    "id": "E152",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "节日来客",
+    "surface": "他扮成了给人送礼物的那个人。进屋时，他摔死在了客厅里。",
+    "answer": "他扮的是圣诞老人，连进门的方式也想照着传说来。他顺烟囱往下爬时滑落，摔断了脖子。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 15",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L92"
+      }
+    ]
+  },
+  {
+    "id": "E153",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "教练的许可",
+    "surface": "这里的鬼能扮成人，但得有人明确允许，才能露出真身。驾校学员指着路边的标志请教，教练照常解释了一句。学员开心地道了谢，下一秒却把教练吓呆了。教练说了什么？",
+    "answer": "教练说“这里允许掉头”。他讲的是车可以转向往回开。学员偏偏是个头能离开身体的鬼，听到许可，真让脑袋掉了下来。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《教练说，可以掉头》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/head-turn.json"
+      },
+      {
+        "label": "￡9.15《头等大事》",
+        "url": "https://ltda.wikidot.com/soup-915"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E154",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "花盆里的纸条",
+    "surface": "她病重时劝我以后好好生活。我送她一盆玫瑰，说花谢了就不再想她。她摸摸花，没说话。她去世后，我在花盆里找到了她写的纸条，上面说我给自己留了一个永远。",
+    "answer": "那朵玫瑰是塑料做的，永远不会凋谢。她一摸就懂了我的心意，生前悄悄把纸条留在花盆里。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《不会凋谢的约定》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/unfading-rose.json"
+      },
+      {
+        "label": "Alice in Reality（YimiQ）《这是献给你的最后一朵花》",
+        "url": "https://ltda.wikidot.com/soup-727"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E155",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "合影时的白光",
+    "surface": "他和自己的搭档合影。白光一闪，平时最听话的搭档竟要了他的命。",
+    "answer": "他是驯狮员，正和狮子拍照。相机闪光惊到了狮子，他自己也一时看不清，没能躲开狮子的袭击。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 8",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L50"
+      }
+    ]
+  },
+  {
+    "id": "E156",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "隔窗数数",
+    "surface": "我对着窗外一层层地数。数到一半，对面的男人也朝我这边数了起来。我顿时浑身发冷。",
+    "answer": "我从高楼里目睹了对面楼里的一起凶杀案。报警时，警察问我出事的是哪一层。我正数楼层，凶手也发现了我，开始数我住在哪一层。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_024",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L255"
+      }
+    ]
+  },
+  {
+    "id": "E157",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "妈妈的秘密仪式",
+    "surface": "爸妈最近老为妈妈的事吵架。她偷偷问我怎么给别人转账，还常常在寂静的屋里挥手比画。一天晚饭后我跟着她出门，总算放了心。",
+    "answer": "妈妈参加了广场舞队。为了不扰民，大家都戴耳机听音乐，她在家也这样练舞。转账是为了买统一的演出服，爸爸却误以为她有了外遇。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《仪式》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L12"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "E158",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "三个泳装女孩",
+    "surface": "三个穿泳装的女孩并排站着。最开心的那个泪流满面，失望的另外两个却一直在笑。",
+    "answer": "这是选美比赛公布名次的时候。冠军喜极而泣，没能夺冠的两个人虽然失望，仍然微笑着面对观众。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 45",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L272"
+      }
+    ]
+  },
+  {
+    "id": "E159",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "初次登门",
+    "surface": "照理说，丈夫是头一次到妻子闺蜜家做客。妻子看了眼丈夫的手机，回家就提出离婚。",
+    "answer": "丈夫的手机自动连上了闺蜜家的无线网络。妻子怀疑他早就来过，还一直瞒着自己，认定两人的关系有问题。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《闺蜜》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L97"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "E160",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "又回到船上",
+    "surface": "她遵照丈夫的心愿，把他从船上送进了大海。谁知风一吹，他又回到了船上。",
+    "answer": "丈夫临终前希望海葬。妻子在船上撒骨灰时遇到逆风，骨灰被吹了回来。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 80",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L482"
+      }
+    ]
+  },
+  {
+    "id": "E161",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "借过一下",
+    "surface": "我刚穿越到武侠世界，就听见系统恭喜我得到了顶级天赋。迎面走来一位高手，往旁边闪了几次，忽然大怒，把我打死了。我们明明素不相识。",
+    "answer": "我的天赋是看一眼就能学会别人的武功。高手侧身让路时用上了轻功，我立刻跟着他动。他往哪边闪，我就往哪边挡。他以为我故意找碴，动起了手。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 哇袄袄袄袄_Woahhhh《狭路相逢》",
+        "url": "https://ltda.wikidot.com/soup-657"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "E162",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "截稿那天",
+    "surface": "到了最后交稿的日子，作家竟然开了天窗。编辑部里人人都感激他。",
+    "answer": "编辑们在室内烧烤，一氧化碳中毒。作家把屋顶那扇天窗打开通风，救了他们。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_006",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L57"
+      }
+    ]
+  },
+  {
+    "id": "E163",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "先救谁",
+    "surface": "一家人集体食物中毒，个个脸色惨白，连站都站不起来。救护人员打算先抬走年纪最大的那位，众人竟齐声喊：“不用救他！”",
+    "answer": "老人早已因病去世。这么多亲戚聚在一处，正是为了给他办丧事。吃坏东西的是前来料理后事的人。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_032",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L750"
+      }
+    ]
+  },
+  {
+    "id": "E164",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "回程的隧道",
+    "surface": "他坐火车去邻镇治病，病完全治好了。回程途中，火车驶进隧道，他却绝望地结束了生命。",
+    "answer": "他此前一直失明，刚刚重见光明。列车进隧道后眼前突然一黑，他没意识到是周围的光线变了，误以为自己又失明了。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《隧道》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L157"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "E165",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "沙滩上的刀",
+    "surface": "两名游客在遮阳伞下发现一具男尸。他背上明明有把刀，身上却没有伤口，验尸也确认他死于疾病。",
+    "answer": "他死于心脏病。游客看到的那把刀，是他背上的文身。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 94",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L566"
+      }
+    ]
+  },
+  {
+    "id": "E166",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "一片尖叫",
+    "surface": "她在满是人的地方遇害。周围的人都听到了她的尖叫，却没人察觉她在求救。",
+    "answer": "她在电影院看恐怖片。银幕上最吓人的一幕刚好出现，其他观众也在尖叫，以为她和大家一样。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 127",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L764"
+      }
+    ]
+  },
+  {
+    "id": "E167",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "又装了几升",
+    "surface": "我用水装满一只大桶，把它放进暖和的屋子。第二天，水一点没少，桶也没变大，我却又往里倒了几升水才满。",
+    "answer": "最初占满整个桶的是一整块冰。它在暖屋里化成液态水，体积变小，桶里就腾出了空位。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《装满以后还能再装》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/ice-filled-drum.json"
+      },
+      {
+        "label": "cst1992 / Matt《The magical water drum》",
+        "url": "https://puzzling.stackexchange.com/questions/31249/the-magical-water-drum"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E168",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "锁好的车",
+    "surface": "车门锁着，车窗全关，车身也没破洞。坐在前排的人却被车外的凶手杀了。",
+    "answer": "这是辆敞篷车。四周的门窗都关好了，车顶却敞开着。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 2",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L14"
+      }
+    ]
+  },
+  {
+    "id": "E169",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "出门就扔",
+    "surface": "男人买了件薄薄的东西，刚走到商店门口，看了一眼就扔进垃圾桶。东西完好无损，他也没觉得吃亏。",
+    "answer": "他买的是刮刮乐。从柜台走到门口这几步路，已经够他刮开彩票了。一看没中奖，随手就扔了。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《出门就扔的商品》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/discarded-purchase.json"
+      },
+      {
+        "label": "Riley / Rupert Morrish《Man buys item, throws it away on his way out》",
+        "url": "https://puzzling.stackexchange.com/questions/64123/man-buys-item-throws-it-away-on-his-way-out"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E170",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "小巷里的红色",
+    "surface": "男人死在巷子里，头边有一根小木棍，身下有一摊红水。木棍没伤过他，红水也不是血。",
+    "answer": "他吃了有毒的红色冰棍，中毒身亡。剩下的冰棍掉到地上，融成红水，只留下木棍。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 202",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1214"
+      }
+    ]
+  },
+  {
+    "id": "E171",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "长大的标志",
+    "surface": "小时候，他总盼着它能早点长出来。等它终于长出来了，他却隔三差五就要把它除掉。",
+    "answer": "他盼着像大人一样长胡子。等真的长大了，为了仪表整洁，又得经常刮胡子。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 冰《黑XX·曲折成长》",
+        "url": "https://ltda.wikidot.com/soup-111"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "E172",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "五分钟破案",
+    "surface": "她向当警察的朋友问了几个问题，只花五分钟就弄清了一桩离奇死亡的原因。警察十分意外，尽管他早就知道答案。",
+    "answer": "两人在玩海龟汤。警察是出题的主持人，他原以为这道题能难住朋友很久。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 156",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L938"
+      }
+    ]
+  },
+  {
+    "id": "E173",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "碗里的礼物",
+    "surface": "我靠乞讨为生。一觉醒来，碗里多了样东西。我拿它换来一顿饱饭，接下来几天过得很舒服。第七天晚上，我死了。",
+    "answer": "碗里是一只装着钱的红包。按当地冥婚的说法，花了里面的钱就等于答应这门亲事。我毫不知情，花了六天。第七晚，已经死去的新娘来接我了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_046",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L904"
+      }
+    ]
+  },
+  {
+    "id": "E174",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "半夜看时间",
+    "surface": "独居的我半夜醒来，想摸手机看看几点。屏幕刚亮，困意便全没了。我连一次密码都还没输。",
+    "answer": "手机提示密码已经连续输错五次，要等三十秒才能再试。就在我醒来前，有人动过我的手机。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 51",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L308"
+      }
+    ]
+  },
+  {
+    "id": "E175",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "托管一只猫",
+    "surface": "他把一只猫托给朋友照料。休假回来，屋里多了一大群猫，朋友正等着他从中挑一只。",
+    "answer": "朋友忘了关门，那只猫跑出去混进了猫群。朋友追上去却认不出来，只好把整群猫都带回来，让主人自己认领。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 70",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L422"
+      }
+    ]
+  },
+  {
+    "id": "E176",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "躲猫猫",
+    "surface": "我和妈妈玩捉迷藏。脚步声越来越近，房门开了，我正好和妈妈四目相对。我连动都不敢动。",
+    "answer": "我躲在床底，妈妈的眼睛竟和我一样贴近地面。她已经没了呼吸，正被人拖着走。走进来的脚步声属于拖着她的那个人。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_009",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L90"
+      }
+    ]
+  },
+  {
+    "id": "E177",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "夜里的牌友",
+    "surface": "夜里，两人相对打牌。其中一个往窗户瞥了一眼，突然觉得自己的性命很危险。屋里并没进来第三个人。",
+    "answer": "外面漆黑，玻璃像镜子一样映出了他自己，却照不出对面的牌友。他想起传说中吸血鬼没有镜像，明白自己和谁坐在了一起。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 210",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1262"
+      }
+    ]
+  },
+  {
+    "id": "E178",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "没吃的冰淇淋",
+    "surface": "哥哥总在想，那天放学回家，要是自己肯吃一支冰淇淋，弟弟也许还活着。",
+    "answer": "新买的冰淇淋放在仓库的冰柜里。弟弟爬高去够，意外跌进去，柜盖也合上了。妈妈让哥哥去拿一支，哥哥说不吃。等到晚饭时全家去找弟弟，已经来不及了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_017",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L178"
+      }
+    ]
+  },
+  {
+    "id": "E179",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "中奖的眼泪",
+    "surface": "小明拧开饮料，发现自己中奖了。看着瓶盖里的“再来一瓶”，他却急得哭了。",
+    "answer": "小明正在考试，突然忘了“顾”字怎么写。他指望从没中奖的瓶盖里找到“谢谢惠顾”四个字，偏偏这次中了奖。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_122",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1740"
+      }
+    ]
+  },
+  {
+    "id": "E180",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "车顶的搭客",
+    "surface": "货车长途行驶后再过磅，车顶多了一只搭便车的小鸟，整车却比出发时轻了。货物一件不少，司机也没换。",
+    "answer": "一路上货车消耗了燃油，产生的废气也排出了车外。油箱里少掉的燃油远比一只鸟重。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《多了乘客，车却更轻》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/lighter-passenger.json"
+      },
+      {
+        "label": "Engineer Toast / Paul Rowe《A semi truck weighing exactly 10,000 pounds》",
+        "url": "https://puzzling.stackexchange.com/questions/10000/a-semi-truck-weighing-exactly-10-000-pounds"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E181",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "大家都在看",
+    "surface": "他上班时突发心脏病，同事们全看见了。他们甚至觉得他今天工作得格外出色，等到叫人来救时他已经死了。",
+    "answer": "他在舞台上扮演一个心脏病发作的人。那一幕演到一半，他真的发病了，同事和观众都以为他演得逼真。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 141",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L848"
+      }
+    ]
+  },
+  {
+    "id": "E182",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "只喝一杯的人",
+    "surface": "甲乙点了一样的冰茶。甲一口气喝了好几杯，每次都现做，乙慢悠悠地只喝了一杯。每杯里都查出了毒物，最后却只有乙中毒身亡。",
+    "answer": "茶水原本没问题，有毒的是杯里的冰。甲喝得快，冰几乎没化就喝完了茶，把冰留在杯里。乙那杯放得久，冰渐渐融进了茶水里。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《喝得更快的人》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/iced-tea.json"
+      },
+      {
+        "label": "generalcrispy / Bozman / Alex Vermillion / Aggie Kidd / Mr Pie《Poisoned Iced Tea》",
+        "url": "https://puzzling.stackexchange.com/questions/2980/poisoned-iced-tea"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E183",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "守着水渴死",
+    "surface": "他一步也没离开自己的家。家门外到处是水，他却在家中活活渴死了。",
+    "answer": "他住在船上。长途航行中，船上的淡水耗尽，门外是无法解渴的海水。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 77",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L464"
+      }
+    ]
+  },
+  {
+    "id": "E184",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "回家开灯",
+    "surface": "妻子推开家门，像往常一样顺手开了灯。这个动作却让丈夫当场丧命。",
+    "answer": "丈夫当时正在维修那盏灯。妻子并不知情，合上开关时丈夫触电身亡。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 15",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L92"
+      }
+    ]
+  },
+  {
+    "id": "E185",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "没见过的人",
+    "surface": "男人回家，发现妻子已经死了。房里只有一个他从没见过的人，而他得从今往后照顾这个人。",
+    "answer": "妻子难产去世，陌生人是他刚出生的孩子，父子这才第一次见面。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 71",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L428"
+      }
+    ]
+  },
+  {
+    "id": "E186",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "全场的目光",
+    "surface": "电影放到一半，邻座始终低着头，浑身发抖。我凑近才听清他在说：“他们都在看我们。”他抬起头时，我才明白全场最特别的是我。",
+    "answer": "邻座抬头露出了空空的眼眶。他早已死去，四周投来目光的也全是亡魂。整间放映厅里，只有我一个活人。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_127",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1795"
+      }
+    ]
+  },
+  {
+    "id": "E187",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "门后的光景",
+    "surface": "男人推门看了一眼海面，才知道昨晚少了一道光。意识到后果，他绝望地结束了生命。",
+    "answer": "他负责照看灯塔。塔灯熄灭后，海上的船只失去了指引，发生了事故。他发现这一切源于自己的疏忽，无法原谅自己。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_001",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L2"
+      }
+    ]
+  },
+  {
+    "id": "E188",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "刚买就撕",
+    "surface": "他刚买到手的东西，转眼就被另一个人当面撕了。他一句话也没说，高高兴兴往里走。",
+    "answer": "他买的是电影票。检票员撕下票根放他入场，他正是来等这一刻的。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 99",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L596"
+      }
+    ]
+  },
+  {
+    "id": "E189",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "夹在书里的钱",
+    "surface": "小明在图书馆翻开一本书，从里面找到一百元。他捏着那张钞票，难过得哭了。",
+    "answer": "书是他自己写的，钞票也是他早先夹进去的。他一直盼着有读者把钱拿走。钱还在原处，他觉得自己的书恐怕一直无人问津。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_005",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L453"
+      }
+    ]
+  },
+  {
+    "id": "E190",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "鼻塞",
+    "surface": "一场小感冒间接要了他的命。出事时，他只是像往常一样准备做晚饭。",
+    "answer": "家里发生燃气泄漏。他感冒鼻塞，没闻到异常气味，做饭时发生了致命事故。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 139",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L836"
+      }
+    ]
+  },
+  {
+    "id": "E191",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "照着地图走",
+    "surface": "他八岁时埋好宝藏，仔细写下了往哪个方向走多少步。长大后他照着纸条找，一步也没数错，却怎么也找不到。",
+    "answer": "他记下的是八岁时的步数。长大后每一步都跨得更远，相同步数会把他带到别处。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 148",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L890"
+      }
+    ]
+  },
+  {
+    "id": "E192",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "甲板上的来客",
+    "surface": "一条蛇落到了客船上。它还没来得及伤人，船上大半乘客就丢了命。",
+    "answer": "乘客看见蛇，一齐往甲板另一侧躲。船突然失去平衡，翻进河里，许多人溺亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 21",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L128"
+      }
+    ]
+  },
+  {
+    "id": "E193",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "另一双脚",
+    "surface": "我每次独自出门，总能听见身后还跟着一双脚。我一直盼着那脚步声消失。现在路上终于只剩我的脚步，我却后悔了。",
+    "answer": "我看不见，爸爸怕我一个人在路上有危险，常常悄悄跟在后面。一天有辆卡车失控，他从身后冲过来把我推开，自己却死在了车轮下。直到那时我才知道一直跟着我的是谁。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_086",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1344"
+      }
+    ]
+  },
+  {
+    "id": "E194",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "倒着走的数字",
+    "surface": "病历上记着，他出生在 1972，死在 1952，享年二十五岁。三个数字一个都没写错。",
+    "answer": "两串数字是医院的房间号。他出生在 1972 号房，二十五年后在 1952 号房去世。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 28",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L170"
+      }
+    ]
+  },
+  {
+    "id": "E195",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "抱走孩子的人",
+    "surface": "几个蒙着脸的人围住一位女士，其中一个手里还拿着刀。没多久，他们抱走了她的孩子。站在旁边的伴侣全程没拦，事后两人还一起付钱道谢。",
+    "answer": "这是一次剖宫产，蒙着脸的是戴口罩的医护人员，伴侣在陪产。孩子刚刚出生，被抱去做检查，夫妻俩付的是医疗费。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《蒙面人抱走了孩子》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/masked-delivery.json"
+      },
+      {
+        "label": "jamesdlin / DooplissForce《Masked strangers take baby at knifepoint》",
+        "url": "https://puzzling.stackexchange.com/questions/38599/masked-strangers-take-baby-at-knifepoint"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "E196",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "背包还在",
+    "surface": "男人死在沙漠里，身上还背着一个没打开的包。如果那个包打开了，他很可能还活着。",
+    "answer": "他从高空跳下，背的是降落伞包。降落伞没能展开，他坠地身亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 47",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L284"
+      }
+    ]
+  },
+  {
+    "id": "E197",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "合照正中央",
+    "surface": "摄影师让他站在合影的正中心。他高高兴兴地拍完，看到杂志上登出的照片却很失望。",
+    "answer": "这张大合照横跨两页。他正好站在中间，脸被夹进杂志的装订缝里了。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 19",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L116"
+      }
+    ]
+  },
+  {
+    "id": "E198",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "下楼",
+    "surface": "听说教学楼夜里闹鬼，我特意等到晚自习后人都走光了才离开。什么也没发生。下楼时，我随口数起台阶，数完才吓坏了。",
+    "answer": "我的教室就在一楼。我刚才一直待在教室里，出门回家根本没有一段楼梯可下。那段刚走完的台阶本不该出现。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_032",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L343"
+      }
+    ]
+  },
+  {
+    "id": "E199",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "阳台上的雨",
+    "surface": "阳台上落下第一滴“雨”时，他已经死了。我叫了一声。等这阵“雨”停下，死的就成了我。",
+    "answer": "楼上的人遇害，血从他家阳台滴到了楼下。我起初以为是雨，发现是血后吓得叫出了声。凶手听到叫声，知道楼下有人发现了这桩命案，又来杀了我。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_085",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1333"
+      }
+    ]
+  },
+  {
+    "id": "E200",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "借宿",
+    "surface": "天快黑时，迷路的女孩找到了一间空屋。她累得要命，翻来覆去好久才睡着。清晨她朝墙上看了一眼，立刻跑了出去。",
+    "answer": "她以为墙上有一幅肖像，整晚都觉得画里的人盯着自己。天亮后人脸消失了，她才看清那是一扇窗。昨晚真有人在窗外盯着她。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_013",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L134"
+      }
+    ]
+  },
+  {
+    "id": "E201",
+    "difficulty": "easy",
+    "kind": "变格",
+    "title": "又一声啼哭",
+    "surface": "这道海龟汤的汤面只有一声婴儿啼哭。我问她汤底是什么。她笑着让我把汤喝下去，记忆渐渐消失。等她说出答案，我又听见一声啼哭，睁开了眼。",
+    "answer": "我已经死了，正在黄泉路上喝孟婆汤。孟婆给的答案是婴儿出生。第一声啼哭是我上辈子出生的声音，喝完汤忘记一生的经历，第二声啼哭就是我在下一世出生的声音。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 田园🐧_TWQE《海龟汤5》",
+        "url": "https://ltda.wikidot.com/soup-433"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "E202",
+    "difficulty": "easy",
+    "kind": "本格",
+    "title": "裤子上的破洞",
+    "surface": "工作时，他低头看见裤子破了一个洞，顿时觉得自己的命就要没了。",
+    "answer": "他是正在舱外作业的航天员，破的是航天服。失去密封后，他暴露在太空环境里，性命危在旦夕。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 2",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L14"
+      }
+    ]
+  },
+  {
     "id": "M001",
     "difficulty": "medium",
     "kind": "本格",
@@ -1600,6 +3228,1714 @@
     "answer": "地图折叠会让重合的两地直接相连。信使已经在折痕上建了一座连接故乡与王宫的桥，展开地图就会把桥和正在过桥的人一起扯开。"
   },
   {
+    "id": "M101",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "不要回头",
+    "surface": "夜里车坏在荒郊。头顶传来三下闷响，她立刻伸手去开车门。又是三下，她却缩回了手。响声断断续续持续了一夜。天亮后，来接她的人只叮嘱了一句“别往后看”。",
+    "answer": "丈夫徒步去求援，约好回来时会敲三下车顶，她听到暗号才开门。第一轮敲击刚好三下，可同样的声音反复响起，她察觉有异，锁着门熬到天亮。村民领她离开时，怕她看见车后的树。丈夫已经遇害，悬在车顶上方的树枝上。风一吹，他的脚便撞在车顶上。"
+  },
+  {
+    "id": "M102",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "教授的捐赠",
+    "surface": "教授遗嘱里说要把自己的骨架捐给医学院。校方已经把它做成教具，直到整理他的办公室时，才知道领错了。",
+    "answer": "教授生前在办公室里收藏着一副装在支架上的骨架。他说的“自己的骨架”指这件藏品，执行遗嘱的人却理解成了他的遗骨。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 166",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L998"
+      }
+    ]
+  },
+  {
+    "id": "M103",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "两下一上",
+    "surface": "高架车站每天上站台和下站台的乘客差不多一样多。三部同样快的扶梯，为什么常年开两部向下，只留一部向上？",
+    "answer": "进站的人陆陆续续赶来，一部上行扶梯就够了。每当一列车靠站，下车的人却会同时涌向出口，需要两部扶梯一起送他们下去。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《两下只一上》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/three-escalators.json"
+      },
+      {
+        "label": "FlanMan / 2012rcampion《Three Subway Escalators》",
+        "url": "https://puzzling.stackexchange.com/questions/86301/three-subway-escalators"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M104",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "连过程也送你",
+    "surface": "他死里逃生后，写了一道很受欢迎的海龟汤。不久，一位讲海龟汤的网红死在他手里。他说，既然对方这么喜欢这道题，干脆把创作过程也送给对方。",
+    "answer": "他曾因生活压力轻生，获救后决定好好活下去，把这段亲身经历写成了谜题。网红盗走作品，冒充原作者。他为了报复，强迫网红经历和自己当时一样的险境。这一次，对方没能活下来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《纸上得来终觉浅，绝知此事要躬行》",
+        "url": "https://ltda.wikidot.com/soup-707"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M105",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "雪怪来了",
+    "surface": "“雪怪会来吗？”妈妈说只要乖乖躺在床上就安全。半夜，爸妈的惨叫把我惊醒。我一步也没离开床，雪怪还是来了。",
+    "answer": "妈妈编了个雪怪的故事哄孩子睡觉。那晚闯进家里的是凶手，先杀害了还没睡的父母。孩子把惨叫当成雪怪来了的信号，坚信留在床上就能躲过一劫，错过了逃走的机会。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_064",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1102"
+      }
+    ]
+  },
+  {
+    "id": "M106",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "曲终",
+    "surface": "许多人一同听着音乐。曲子忽然断了，其中一个人便丢了性命。",
+    "answer": "现场在表演高空走钢丝。演员看不见，事先约好走到尽头才停音乐。中途突然断电，音乐戛然而止，他以为已经抵达平台，失足坠亡。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_025",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L266"
+      }
+    ]
+  },
+  {
+    "id": "M107",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "五步之遥",
+    "surface": "一个人和自己的车相隔三十米。他只迈了五步就坐进了车里，车始终停在原地。",
+    "answer": "他在十楼上班，车停在地下车库的电梯口。三十米主要是上下的距离，坐电梯就走完了绝大部分路程。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_007",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L68"
+      }
+    ]
+  },
+  {
+    "id": "M108",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "不该拨的电话",
+    "surface": "男人给爱人打电话，她一直没有接。等他到家，她已经遇害。事后他才明白，如果那个电话没有打过去，她或许还活着。",
+    "answer": "有人盯上了男人的投标文件，趁他不在闯进家里。爱人发现陌生人后躲了起来，手机却没静音。男人打来的那通电话响了，躲藏的位置因此暴露。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_140",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1938"
+      }
+    ]
+  },
+  {
+    "id": "M109",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "少了一块寿司",
+    "surface": "三位母亲各带着自己唯一的女儿吃饭。桌上只有她们。大家闭眼祝福时，每对母女都各伸一只手相握，始终没有换手。有人趁机用手拿了块寿司，最小的孩子知道自己没拿，立刻猜到是最年长的人。",
+    "answer": "桌边只有四代人，最小的孩子、妈妈、外婆和曾外婆。妈妈和外婆既是母亲又是女儿，两只手都牵着人。只有孩子和曾外婆各空一只手，孩子自然知道是谁拿的。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《谁偷吃了那块寿司》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/four-generations.json"
+      },
+      {
+        "label": "TTT / Dan Russell《The missing piece of sushi》",
+        "url": "https://puzzling.stackexchange.com/questions/38681/the-missing-piece-of-sushi"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M110",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "白发的烦恼",
+    "surface": "朋友约我今天就溜出去玩。我说最近一定会被老师发现，过些日子，等头上的麻烦解决了就行。他为什么偏偏挑错了时候？",
+    "answer": "我刚把头发染成了白色，老师一下就记住了我。朋友在校外约我逃课，我觉得这头白发太显眼，打算等染回原来的颜色再说。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_124",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1762"
+      }
+    ]
+  },
+  {
+    "id": "M111",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "生日那盘菜",
+    "surface": "小时候每逢生日，爸爸都会端来一盘排骨。后来这道菜消失了好些年。今年爸爸又端上排骨，说了一句话，我一下子哭了。",
+    "answer": "我是爸爸捡来的。他曾哄我说妈妈在国外当特工，每年都寄来亲手做的排骨。怕我长大后识破，他又说妈妈已经牺牲。如今爸爸患了阿尔茨海默病，忘了后来的说法，又笑着告诉我妈妈寄菜来了。其实我早知道，一直给我做菜的都是爸爸。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_019",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L200"
+      }
+    ]
+  },
+  {
+    "id": "M112",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "请它先上楼",
+    "surface": "他在大堂叫来电梯，进去按了二楼又马上出来。目送空电梯上去后，他在原处再按一次呼梯键，这才顺利回到高层的家。",
+    "answer": "几部电梯共用一个呼梯键。先来的那部读卡器坏了，只能到不刷卡也能去的公共楼层。它停在大堂，按键就只会再开这部的门。把它送上二楼，才能叫来另一部刷卡回家。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《送走的空电梯》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/empty-elevator.json"
+      },
+      {
+        "label": "Gabriel Burns / user21939《The Empty Elevator》",
+        "url": "https://puzzling.stackexchange.com/questions/35609/the-empty-elevator"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M113",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "教授的示范",
+    "surface": "教授伸手碰了牛粪，接着舔了舔手指。见学生一声不吭，他得意地说自己舔的是另一根手指。学生提醒他，半小时前他就表演过一次了。",
+    "answer": "上一次他用食指碰牛粪，舔了中指。这次换成用中指碰、舔食指。大家已经看穿了把戏，还看见他舔了上一次弄脏的手指。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《旧曲新编》",
+        "url": "https://ltda.wikidot.com/soup-027"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M114",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "第三十页",
+    "surface": "老人每周都去图书馆借书。挑书时，无论拿起哪一本，他都要先翻到第三十页。",
+    "answer": "书是替腿脚不便的孩子借的。老人不识字，孩子便在看过的书的第三十页留下记号，老人凭它就能避开读过的书。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_011",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L112"
+      }
+    ]
+  },
+  {
+    "id": "M115",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "变心的他",
+    "surface": "他以前总把好吃的留给我，后来却一到饭点就把我拱开，抢着吃个精光。直到他被主人带走，再也没回来，我才明白他一直爱我。",
+    "answer": "我和他是养在同一个圈里的两头猪。他听说主人要挑一头肥猪宰掉，才拼命抢我的食物，把自己养得更肥。最后主人果然挑走了他，我活了下来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_088",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1366"
+      }
+    ]
+  },
+  {
+    "id": "M116",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "汉堡涨价之后",
+    "surface": "汉堡店把每个汉堡的价格调高了两块钱。没过一个月，店里的员工就全都辞职了。",
+    "answer": "原先顾客付整钞，常把找回来的零钱留给店员当小费。涨了两块，价格刚好凑整，大家少了一笔收入。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 4",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L26"
+      }
+    ]
+  },
+  {
+    "id": "M117",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "巧克力的大小",
+    "surface": "弟弟养的仓鼠死了。妈妈为了安慰他，给了他一块和仓鼠差不多大的巧克力。过了没多久，哥哥也死了。",
+    "answer": "弟弟把巧克力的大小和死去的仓鼠联系起来，以为失去的对象越大，妈妈就会给越大的巧克力。为了得到一块更大的，他害死了哥哥。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_007",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L475"
+      }
+    ]
+  },
+  {
+    "id": "M118",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "平安夜的秘密",
+    "surface": "小时候，我意外撞见了夜里的圣诞老人。他给我一张贺卡，叮嘱我千万别告诉爸妈。许多年后，我翻进一扇窗，终于明白当年该保守什么秘密了。",
+    "answer": "当年的圣诞老人其实是小偷，用贺卡哄我保密。长大后我也成了小偷，在平安夜扮成圣诞老人入室行窃，正巧也被一个孩子发现。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《圣诞传承》",
+        "url": "https://ltda.wikidot.com/soup-023"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M119",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "上岸的水手",
+    "surface": "他当过水手，有一次出海遇险，全靠吃鱼才活了下来。获救后，他每次见到鱼都恶心得发抖。",
+    "answer": "海上缺粮，同伴接连死去。幸存者靠已故同伴的遗体作饵，才钓到鱼撑到救援。从此他看见鱼，就会想起那段求生经历。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《鱼》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L142"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M120",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "菜园寻宝",
+    "surface": "我刚吃过爷爷亲手种的菜，就和小伙伴跑去菜园挖宝。挖出来的东西让我吓得崩溃，爷爷也被警察带走了。",
+    "answer": "爷爷奶奶约好，先离开的人就葬在家里的菜园，陪伴留下的人。奶奶去世后，爷爷依约把她安葬在那里，没告诉家人。我玩耍时挖到了棺木，以为爷爷杀了人。消息传开后，警察带走了爷爷调查。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_090",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1388"
+      }
+    ]
+  },
+  {
+    "id": "M121",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "那堵墙别动",
+    "surface": "母亲离家后，我常在半夜听见墙里传出三短三长的敲击声。父亲说是老鼠，我觉得好玩，偶尔会敲回去。父亲病逝后，我在他的遗物里找到一把钥匙和一张纸条，嘱咐我千万别动那堵墙。我想起了住校前最后一次敲墙的那个暑假。",
+    "answer": "父亲怀疑母亲不忠，把她囚在我卧室隔壁的暗室里。母亲怕他伤害我，不敢呼救，只能深夜敲墙。她每天都在墙上刻下日期，记下我有没有回应。住校之后，整整十三年都只有“没敲”。父亲住院后无人再给她送食物和水，她死在了墙的另一边。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 一个仰望星河的人0_look at the stars 0《墙》",
+        "url": "https://ltda.wikidot.com/soup-469"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M122",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "窗外的老树",
+    "surface": "小时候天黑了还在外头玩，老树就吓唬我们，说树妖要来抓人了。我们问树妖长什么样，老树扮个鬼脸，把大家都吓跑了。许多年后，老树走了，窗外那棵老槐树也没了。直到看见树桩上的年轮，我们才发觉已经过去了这么多年。",
+    "answer": "我们把村里那位老教师叫作“老树”。我们总爱围着教室外的老槐树玩，他担心天黑不安全，才扮鬼脸赶我们回家。他一直悉心照看那棵树，七八十岁了还在教孩子。老师去世后，葬在了老槐树下。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · zouyuan《年轮》",
+        "url": "https://ltda.wikidot.com/soup-993"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M123",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "她说谢谢",
+    "surface": "瘫痪的妻子在浴缸中溺亡，临终前还向丈夫道了谢。丈夫轻生未遂，在病床上坚称自己早已厌倦照料妻子，还拿她身上的手印当作自己杀人的证据。警察却觉得那双手做的事恰恰相反。",
+    "answer": "丈夫为照顾妻子辞了职，长期操劳，身体也垮了。妻子洗澡时不慎滑入水中，他拼命往上拉，手印就是那时留下的。妻子见他无力再撑下去，自己掰开了他的手。丈夫没能救回她，把她的死全揽在自己身上。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 公明不姓宋《罪与赎》",
+        "url": "https://ltda.wikidot.com/soup-307"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M124",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "双双倒地",
+    "surface": "两个人打得难分难解。等对手终于撑不住晕了过去，他连忙也倒在地上。",
+    "answer": "两人正在打拳击。有人绑架了他的女儿，威胁他只要赢了比赛就撕票。眼看对手倒下，他只好跟着倒下，想避免获胜。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 93",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L560"
+      }
+    ]
+  },
+  {
+    "id": "M125",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "唯一停歪的车",
+    "surface": "周一我把车停得和旁边一排车整整齐齐，搭同事的车回了家。周二一看，只有我的车斜跨两个车位。车没动过，地上的线也没人重画。",
+    "answer": "周一积雪盖住了车位线，大家都跟着先到的车停。雪融化后，那一批车陆续开走，新来的车按线停好了，只有我还停在原先那排歪斜的位置上。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《一夜之间停歪的车》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/crooked-parking.json"
+      },
+      {
+        "label": "FlanMan / Tom《Explain this bad parking job》",
+        "url": "https://puzzling.stackexchange.com/questions/105855/explain-this-bad-parking-job"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M126",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "第二场婚礼",
+    "surface": "男友举行婚礼时，我站在新娘的位置之外。等到他的死讯传来，我反倒有机会穿上婚纱，嫁给了他。",
+    "answer": "男方家里反对我们在一起，逼他娶了别人。他婚后痛苦不堪，我帮他制造了已经去世的假象。外人都以为他死了，我们终于能在一起，私下结了婚。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_087",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1355"
+      }
+    ]
+  },
+  {
+    "id": "M127",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "这次我忍住了",
+    "surface": "“这次一定要做个好孩子。”那晚我反复提醒自己，终于忍住了。后来新闻播报了我家发生的凶案，凶手还没找到。",
+    "answer": "我是一条狗。以前每有陌生人靠近我就叫，主人一家一直训练我要安静。那晚我在后院惊醒，看见陌生人偷偷进屋，第一次忍住没叫。屋里的主人们都被那个人杀害了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_049",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L937"
+      }
+    ]
+  },
+  {
+    "id": "M128",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "一盏盏灭掉",
+    "surface": "假期，宿舍楼里只剩我一个人。厕所的灯打不开，我喊了一声，走廊亮了，厕所的灯也亮了，地上多了一摊血。我跑回宿舍，走廊的灯一路亮起，又从远到近依次熄灭。每次上一盏重新亮起，下一盏就灭了。我最后悔的，是没关自己屋里的灯。",
+    "answer": "有只鬼只能在亮着的灯之间移动。它待在哪盏灯里，哪盏就会暂时变暗，离开时灯下会留下血迹。喊声和奔跑声点亮了走廊的声控灯，给它铺出一条路。宿舍的灯一直亮着，它便能跟进屋来。屋里陷入黑暗时，我也没能活下来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《灯鬼》",
+        "url": "https://ltda.wikidot.com/soup-854"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M129",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "大雾中的两辆车",
+    "surface": "大雾中，两辆迎面驶来的车擦肩而过。车身没有相碰，两名司机却在交会的一瞬间双双身亡。",
+    "answer": "为了看清路中央的分界线，两名司机都把头探出了车窗。两车相距太近，司机的头撞在了一起。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 186",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1118"
+      }
+    ]
+  },
+  {
+    "id": "M130",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "门外的粉裙子",
+    "surface": "隔壁独居的男生家里进了个长发女人，穿着粉裙子。夜里那边吵得厉害，天亮后我在门口看见一袋碎裙子和长头发。男生却不肯告诉我，昨晚那女人去哪了。",
+    "answer": "我看到的长发女人就是邻居本人。他喜欢戴假发、穿女装。那晚母亲已在屋里等他，撞见这身打扮，争吵中把他的裙子和假发剪了。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《粉色连衣裙的女人》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L22"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M131",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "门外一切如常",
+    "surface": "妈妈叮嘱我，外面的病毒能让人变成吃人的丧尸，千万别开门。后来妈妈一直没回来。我终于鼓起勇气出门，发现街上一切正常，连一只丧尸也看不见。",
+    "answer": "病毒能随空气传播，关着门的我也已经感染，甚至在失去意识时吃掉了妈妈。门外的人全变成了丧尸。在同样成了丧尸的我眼里，他们看起来和我没什么两样。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_097",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1465"
+      }
+    ]
+  },
+  {
+    "id": "M132",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "忽远忽近",
+    "surface": "哒、哒、哒，越来越近。咚咚咚。哒、哒、哒，越来越远。哗啦一声，脚步又近了。最后有人对我说：“找到你了。”",
+    "answer": "我目睹了一起凶杀案，为躲避凶手逃进洗手间。脚步停在隔间外，他敲了敲门又走远了。我一放松，不小心碰到了冲水开关。水声把他引了回来，他从门下的空隙看见了我。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_009",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L497"
+      }
+    ]
+  },
+  {
+    "id": "M133",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "失而复得的手机",
+    "surface": "和朋友在酒吧玩时，我发现手机丢了。朋友替我拨过去，一个男人接了，环境太吵，没说两句就断了。回家找到了手机，我却比丢了它还害怕。",
+    "answer": "手机就在床头。我这才想起自己出门时根本没带它。我一直独居，刚才却有人在我家里接起了电话。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_034",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L365"
+      }
+    ]
+  },
+  {
+    "id": "M134",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "洞穴野餐",
+    "surface": "两个人带着一箱冰啤酒进洞野餐，后来都死在保冷箱旁边。问题出在他们想让啤酒一直冰凉。",
+    "answer": "箱子里放着干冰。干冰逐渐变成二氧化碳，洞内空气不流通，两人最终窒息身亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 215",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1292"
+      }
+    ]
+  },
+  {
+    "id": "M135",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "借一个还两个",
+    "surface": "昨天亮亮踢球惹了祸，回来却说找到了赚钱的办法。今天他向我借了一个足球，保证明天还我两个新的。我借了。后来我再也没等到他来还球。",
+    "answer": "昨天他踢破了窗户，球偏偏掉进一处凶案现场。凶手怕他看见沾血的球，给了一大笔钱让他另买。亮亮以为这样就能赚钱，第二天借球又去了一次，成了第二名死者。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 田园🐧_TWQE《生财之道2》",
+        "url": "https://ltda.wikidot.com/soup-519"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M136",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "书上的甲壳虫",
+    "surface": "一只甲壳虫压住了一本书。旁边散着几块砖，还有个被压死的男人。",
+    "answer": "甲壳虫是一辆大众汽车，书是维修手册。男人自己修车时用砖头架着车，车从砖上滑落，酿成惨剧。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 209",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1256"
+      }
+    ]
+  },
+  {
+    "id": "M137",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "同一所大学",
+    "surface": "她答应那个成绩很差的男生，只要两人进了同一所大学，就和他交往。后来，他真出现在她的课堂上，她却崩溃了。",
+    "answer": "她考进了医学院，他却落榜了。两人再次相遇是在解剖课上，男生已经去世，成了供学生学习人体结构的“大体老师”。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《条件》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L117"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M138",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "葬礼上的相遇",
+    "surface": "母亲的葬礼上，妹妹和一位英俊的男客聊得很投机。回家后，她却杀了亲姐姐。姐妹俩和那位客人有什么关系？",
+    "answer": "男人是家里的熟人，妹妹在葬礼上对他动了心。她想再见他一次，竟想到只要姐姐也办葬礼，他就很可能再次前来吊唁。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_076",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1234"
+      }
+    ]
+  },
+  {
+    "id": "M139",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "下一任首席",
+    "surface": "舞团每月换一次首席。她们来自世界各地，上台却都穿同一双红鞋。轮到我之前，公司拼命让我吃好喝足。见到还在跳的上一任，我才知道自己走不了了。",
+    "answer": "红鞋有个诅咒，穿上后舞步就再也停不下来，直到人耗尽体力死去。公司靠不间断的表演赚钱，提前让新人吃饱喝足，只为了让下一场舞撑得够久。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_056",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1014"
+      }
+    ]
+  },
+  {
+    "id": "M140",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "被叫到名字的人",
+    "surface": "有人念出她的名字，两名男子便把她带走了。几年后，她在医生和许多人的看护下按时死去。",
+    "answer": "她因杀人被判死刑。法官在庭上宣判后，两名法警将她带走。几年后行刑时，医生和监狱工作人员都在场。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 41",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L248"
+      }
+    ]
+  },
+  {
+    "id": "M141",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "轻轻一推",
+    "surface": "男人朝一颗保龄球轻轻推了一下，不久就被送进了医院。这和一堂物理课有关。",
+    "answer": "教授把保龄球吊起来当摆锤，在自己鼻尖前演示能量守恒。原本让球自然摆出去，回来时不会超过起点。他松手时多推了一下，球摆回来撞到了他。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_015",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L563"
+      }
+    ]
+  },
+  {
+    "id": "M142",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "蜜月后的那碗汤",
+    "surface": "男人在餐馆点了碗海龟汤。喝完，他才明白蜜月里发生了什么，绝望之下结束了生命。",
+    "answer": "蜜月途中遭遇海难，一行人困在荒岛上，妻子没能熬过饥荒。同伴用她的肉煮了汤，谎称那是海龟汤。获救后，他尝到真正的海龟汤，发现味道完全不同，终于猜到自己当时吃了什么。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《海龟汤的故事》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L2"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M143",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "不讨喜的预言术",
+    "surface": "这种法术要求算命的人每次开口，必须把好处和坏处都说全。古人靠它做生意，总被嫌扫兴。传到现代，同一位传人却能让两群观点相反的人都以为只有他赞同自己。他从没破过规矩。",
+    "answer": "他每次都完整录下吉凶两面，之后才剪成两段，用两个互不关联的账号分别发布。两边的观众只看见合自己心意的那一半，也不知道两个账号背后是同一个人。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《同一门预言术》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/two-oracles.json"
+      },
+      {
+        "label": "瑞颜（RuiYanRY）《聊斋 · 卜算》",
+        "url": "https://ltda.wikidot.com/soup-583"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M144",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "除夕的包裹",
+    "surface": "除夕，养父母收了个包裹，怎么也不肯让我看。我气得掀翻了桌子。后来我偷偷拆了包裹，却装作什么都没看见，和他们有说有笑地过完了年。",
+    "answer": "亲生父母当年因为家贫才把我托付给别人。我以为养父母不想让我和亲人相见。包裹里却是亲生父母意外离世的证明和留给我的信。他们感谢养父母，希望我好好生活。我不想让养父母担心，便把悲伤藏了起来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 本意《特殊的春节》",
+        "url": "https://ltda.wikidot.com/soup-339"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M145",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "三十秒后",
+    "surface": "法师凭一段声音驱鬼，几十年都很灵。今天鬼刚要散去，声音一到三十秒就断了，鬼又扑了回来。法师一查，法术还灵，却决定收山，再接生意就得倒贴。",
+    "answer": "他用手机播放驱鬼法术的录音。平台改了收费规则，现在只能免费试听三十秒。想在收费驱鬼时用完整录音，授权费比他每次能赚的钱还多。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《法师的三十秒》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/ghost-paywall.json"
+      },
+      {
+        "label": "瑞颜（RuiYanRY）《聊斋 · 隐退记》",
+        "url": "https://ltda.wikidot.com/soup-576"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M146",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "门口的出租车",
+    "surface": "男人从屋里出来，抬手拦了辆出租车。这一走，他再也没能回到那间屋。",
+    "answer": "他刚偷完东西。偏巧拦到的出租车是屋主开的，司机认出他从自家出来，直接把他送去了警局。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_010",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L101"
+      }
+    ]
+  },
+  {
+    "id": "M147",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "共舞",
+    "surface": "一对舞伴在比赛中轮流衔过同一朵玫瑰。后来两人都死了，另一对舞伴赢得了比赛。",
+    "answer": "两人在跳探戈，嘴对嘴传花是编排好的动作。对手为了夺冠在这朵道具花上动了手脚，两人因此中毒身亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 143",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L860"
+      }
+    ]
+  },
+  {
+    "id": "M148",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "雪地孤树",
+    "surface": "一个人挂在雪原中唯一一棵树上，已经没了呼吸。第一个发现他的人回头一看，雪地里只有自己来的脚印。",
+    "answer": "死者是跳伞者。降落伞缠在树枝上，他被绳索勒住身亡，从来没有踩过地上的雪。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 101",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L608"
+      }
+    ]
+  },
+  {
+    "id": "M149",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "父亲归来",
+    "surface": "父亲在海上出了事故，活着回来了。从那以后，儿子再也没动过一下。",
+    "answer": "父亲在海难中失去了双臂。那个活灵活现的“儿子”其实是他亲手操纵的木偶，失去双臂后他没法再让木偶动起来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_040",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L838"
+      }
+    ]
+  },
+  {
+    "id": "M150",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "十年的约定",
+    "surface": "十年前，我做了一个自私的决定。十年后，我把真相告诉病床上的她。她知道自己就要因为那个决定而死，却笑着说很庆幸。她走后，我仍能看见十年前那个对我微笑的她。",
+    "answer": "我爱上了一个虚拟角色。神明答应让她来到现实，和我相爱，代价是她只有十年寿命。我答应了。临终时她说，正因为我的选择，她才有机会真正活过这十年。后来我看到的笑容，来自虚拟世界里原来的那个角色。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 空白《抉择》",
+        "url": "https://ltda.wikidot.com/soup-826"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M151",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "反季节的车厢",
+    "surface": "同一辆车，每次都朝同一个方向停在屋檐下。两个晴天的同一时刻去取车，盛夏的车厢还挺凉快，冬天的却晒得发烫。没人开过空调。",
+    "answer": "夏天午后太阳位置高，屋檐的影子正好罩住车。冬天太阳位置低，阳光反倒能从屋檐下斜射进车窗，把密闭的车厢晒热。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《冬天烫，夏天凉》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/winter-car.json"
+      },
+      {
+        "label": "dotancohen / GentlePurpleRain《Car hotter in winter》",
+        "url": "https://puzzling.stackexchange.com/questions/24120/car-hotter-in-winter"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M152",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "第六遍告别",
+    "surface": "“我对你失望透了，再也不回来了。”同样一句话，我写了一遍又一遍。写到第六遍，我知道自己这下麻烦大了。",
+    "answer": "我杀害了妻子，想让别人以为她负气出走，便冒充她写告别信。试了六次，我的字还是一点都不像她的笔迹。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《伪造》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L112"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M153",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "写给谁的规矩",
+    "surface": "“可以相信穿红衣服的女人。她带陌生人来时，别怕。随身那件东西千万不能弄丢。”最后一条突然换了称呼，“如果您看到了这些规矩，请把他……”",
+    "answer": "这些话写在一位患阿尔茨海默病的老人随身佩戴的铭牌上。穿红衣服的是女儿，带来的可能是亲友或医生。最不能丢的就是这块牌子，正面有姓名、住址和电话。最后一条写给遇见走失老人的路人，请他们联系女儿，帮父亲回家。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 小怪兽_xiaoguaishou91《规则怪诞？》",
+        "url": "https://ltda.wikidot.com/soup-782"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M154",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "门口的烟头",
+    "surface": "我发现门口那几枚烟头是邻居阿姨特意丢的，而且天天都丢。知道原因后，我一点也气不起来。",
+    "answer": "她发现有人盯上了独居的我，便故意留下烟头，想让对方以为这里还住着一个抽烟的男人。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 92",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L554"
+      }
+    ]
+  },
+  {
+    "id": "M155",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "他发来的自拍",
+    "surface": "我提议和新认识的网友互换照片。我把自己的照片发过去，他发回来的竟然是同一张。放大看了看，我顿时浑身发冷。",
+    "answer": "照片里我身后的床底下露出了一只脚。他把我的照片原样发回来，是因为那张照片里也拍到了他。这个网友此刻就躲在我的床下。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《交换照片》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L132"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M156",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "爽快的折扣",
+    "surface": "我在小卖部抱怨，上回老板娘把零食算贵了。这次看店的男人二话不说就给我打了折。我得意了一晚上，第二天看完新闻却一阵后怕。",
+    "answer": "新闻说这家店的老板夫妇遇劫身亡。给我打折的正是劫匪，他害死店主后冒充老板收钱，只想赶紧拿到现金，当然不在乎少收一点。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《打折的零食》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L127"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M157",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "雨中的约定",
+    "surface": "小时候下大雨，总是他背着我走。今天雨又这么大，我独自站在他的墓前。碑上是他向我道歉，说他失约了。可我最不能原谅的人是自己。",
+    "answer": "爷爷把我带大，答应过我会一直陪着我。进城读书后，我嫌他唠叨。那天他特地提着水果来校门口看我，我怕同学笑话，竟叫他再也别来找我。我想着考完试再向他道歉，他却在回去的路上出了车祸，再也没能回来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 失沂Schizophrenia《“我们”的约定》",
+        "url": "https://ltda.wikidot.com/soup-551"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M158",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "怀旧的礼物",
+    "surface": "邻家男孩送了一只旧八音盒，女孩感动得答应了他的追求。后来她不小心摔坏了盒子，当夜就搬了家。",
+    "answer": "八音盒和她小时候的那只一模一样。摔开夹层后，她看到了爱犬的照片。那是她亲手放进去、连同盒子一起埋在狗墓里的。为讨她欢心，男孩竟挖开了那座墓。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_014",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L145"
+      }
+    ]
+  },
+  {
+    "id": "M159",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "画室避雨",
+    "surface": "一个浑身湿透的女人敲开画室的门，请求避雨。她饶有兴趣地欣赏画作，指着其中一幅问：“这是哪儿？”画家只报了个地名，就招来了报复。",
+    "answer": "画上是小镇郊外一座废弃工厂。女人正是在那里遇害的，前来避雨的是她的亡魂。她认定画家既然能画出现场，就一定与自己的死有关，转而向他报复。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_131",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1839"
+      }
+    ]
+  },
+  {
+    "id": "M160",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "离门六十米",
+    "surface": "从那道闸门出去才六十米，他就被踩死了。除了衣服，他身边只剩一根短杆。",
+    "answer": "这是赛马的起跑闸。他是骑师，刚出闸就摔下马，被后面跟上的马群踩死。那根短杆是马鞭。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 23",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L140"
+      }
+    ]
+  },
+  {
+    "id": "M161",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "老地方停车",
+    "surface": "她的死和你每天停车的地方有关。大家都劝你换个地方，你却依旧照停不误。后来我害了你，你竟和她死于同样的原因。",
+    "answer": "男人总把车停在消防通道上。一次失火，救援因此延误，女人没能生还。我见他毫无悔意，便报复他，故意让他家也遭了火灾。他的车再度挡住救援，这次丧命的是他自己。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_135",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1883"
+      }
+    ]
+  },
+  {
+    "id": "M162",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "听话的孩子",
+    "surface": "爸爸弄脏了地板，妈妈也不肯做饭了。我低头看看自己的双手，开心地想，这回我总算是个不会被送走的好孩子了。",
+    "answer": "亲生父母曾嫌我不听话而抛弃我。听说养父母也要送走我，我便害死了他们。地上是养父的血，养母倒在厨房里。我以为只要再没人能把我送走，就证明自己很乖。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_023",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L244"
+      }
+    ]
+  },
+  {
+    "id": "M163",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "坏掉的尾灯",
+    "surface": "车还在路上跑，男人就故意弄坏了它的尾灯。警察拦下车，先把他救了出来，接着带走了开车的人。",
+    "answer": "他被绑架了，关在汽车的后备厢里。外面的人看不见他，他便弄坏尾灯求救。车被拦下检查，他才得以脱险，司机正是绑匪。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《砸了车灯却获救》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/broken-taillight.json"
+      },
+      {
+        "label": "FumbleFingers / Beastly Gerbil《Why didn't they arrest Bob?》",
+        "url": "https://puzzling.stackexchange.com/questions/45170/why-didnt-they-arrest-bob"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M164",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "为他争取重判",
+    "surface": "砸坏橱窗的男人本来有望不用坐牢。辩护人一番话让他真的进了监狱，而这恰好是辩护人想争取的结果。",
+    "answer": "男人无家可归，冬天就要到了。辩护人担心他熬不过寒冬，恳请法庭让他入狱，至少有住处、衣物和饭吃。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 161",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L968"
+      }
+    ]
+  },
+  {
+    "id": "M165",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "两个拥抱",
+    "surface": "他越了界，她迎着人群而来。两人这一“抱”，把打瞌睡的我惊醒了。前面路口恰巧有人停下来，我慌忙也给了他一个“拥抱”。",
+    "answer": "我在高速公路上疲劳驾驶。一辆车越过实线变道，撞上了逆行的车，巨响把我惊醒。偏偏前车错过出口突然停下，我慌得踩错踏板，又撞了上去。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《拥抱》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/embrace.json"
+      },
+      {
+        "label": "朝夕（gnoh）《拥抱》",
+        "url": "https://ltda.wikidot.com/soup-021"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M166",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "写下你的名字",
+    "surface": "男人恭恭敬敬递出一张纸。对方只写下自己的名字，他就立即杀了对方。他想让这张纸有什么特别之处？",
+    "answer": "死者是他痴迷的明星。他想独占偶像生前最后一次亲笔签名，所以等对方签完，就杀害了偶像。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_089",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1377"
+      }
+    ]
+  },
+  {
+    "id": "M167",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "一根火柴的时间",
+    "surface": "男人在一片黑暗中耐心等着有人来接他。点亮一根火柴后，他终于看清身旁那张脸，知道自己只能死在这里了。",
+    "answer": "他是囚犯，和一名狱卒约好，借下一场葬礼藏在棺材中离开监狱，再由狱卒来救他。下葬后他才借火光看清，棺材里的死者恰好就是那名狱卒。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_077",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1245"
+      }
+    ]
+  },
+  {
+    "id": "M168",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "捡来的洗衣机",
+    "surface": "拾荒人天黑时从郊外捡回一台洗衣机。睡到半夜，他被一阵响动惊醒，听起来竟像那台洗衣机在运转。",
+    "answer": "洗衣机曾装过一桩命案中死者的遗体。趁凶手在不远处忙碌，拾荒人把机器当废品拉走了。凶手跟到他家，夜里偷偷进来开动了机器，想洗掉留下的血迹。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_051",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L959"
+      }
+    ]
+  },
+  {
+    "id": "M169",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "乐园合照",
+    "surface": "母子俩去游乐园玩，把开心的合照发到了网上。几天后，两人在家中遇害，凶手也曾出现在那张照片里。",
+    "answer": "他们自拍时无意中拍到了一名逃犯。逃犯看到了照片，担心行踪暴露，又从他们发过的其他照片认出了住处，找上门将两人杀害。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 38",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L230"
+      }
+    ]
+  },
+  {
+    "id": "M170",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "不领情的乘客",
+    "surface": "老人走了很远才上公交车。有人当着大家的面大声招呼她过来坐，她反倒很不高兴，退到了车厢后面。",
+    "answer": "她正打算偷一个女孩包里的东西。让座的人看见了，特意大声招呼，把大家的目光都引到了她身上。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 61",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L368"
+      }
+    ]
+  },
+  {
+    "id": "M171",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "生日掌声",
+    "surface": "吹完生日蜡烛，听着朋友们为自己鼓掌，寿星终于明白当年探险时发生了什么。到场的朋友全死在了他手里。",
+    "answer": "他双目失明。当年一行人断粮，大家约定每人牺牲一只手来保命。生日那天，朋友们竟个个都能拍手。他这才知道当初只有自己失去了一只手，盛怒之下杀了骗他的同伴。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_071",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1179"
+      }
+    ]
+  },
+  {
+    "id": "M172",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "第一次见面",
+    "surface": "小美去见网友小明。她先问了一句，得到肯定的答复才上车。三分钟后，她看了眼手机，突然尖叫起来。",
+    "answer": "小美问司机是不是小明，陌生男人顺势冒认。三分钟后真正的小明才发来消息。她这才知道自己认错了人，车门和车窗也都锁住了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_008",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L79"
+      }
+    ]
+  },
+  {
+    "id": "M173",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "人都回来了",
+    "surface": "两名宇航员返回地球，世上只剩他们俩。同伴去世后，其中一人发现大家全回来了。他试着和人交谈，随后却绝望地结束了生命。",
+    "answer": "地球上最后的同伴也死了。他孤独到了极点，眼前仿佛又有了熙来攘往的人群。一开口交谈，他才意识到那些人只是幻象，地球上只剩他一个人。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_004",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L442"
+      }
+    ]
+  },
+  {
+    "id": "M174",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "早班车上的误会",
+    "surface": "赶早班车时，我刚坐下，全车的人就开始盯着我看。我赶紧证明事情和他们想的不一样，大家的眼神反而更惊恐了。",
+    "answer": "我起晚了，买了个烤红薯当早饭，慌忙坐下时一屁股把它压扁了。裤子后面挤出一团冒着热气、像黄泥一样的东西，大家全误会了。我想证明那是红薯，竟捏起一块就吃。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_120",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1718"
+      }
+    ]
+  },
+  {
+    "id": "M175",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "偏偏是你",
+    "surface": "甲躲在硬壳里，庆幸刚逃过一劫。看见乙来了，甲大惊失色。乙却说“咱俩原本就连在一起，让我来刚合适”。紧接着甲就被顶了出来。",
+    "answer": "这是餐桌上一条熟蟹腿的两节在说话。甲是卡在粗壳里的蟹肉，乙是刚从同一条腿上折下来的细腿节。食客用细的那截把粗壳里的肉捅了出来。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《般配》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/perfect-fit.json"
+      },
+      {
+        "label": "妄想摘星辰（WXmirage）《般配》",
+        "url": "https://ltda.wikidot.com/soup-812"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M176",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "只看两眼",
+    "surface": "一个透明瓶子上细下粗，没有刻度。她沿着水面做了记号，拧紧盖子倒过来。水一静下来，她就确信这瓶水恰好装了一半。她看见了什么？",
+    "answer": "倒过来以后，水面又回到了原来的那道记号。正放时水占据记号的一侧，倒放时刚好占满另一侧。水量没变，两边的容积自然一样大。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《不用刻度的半瓶水》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/half-bottle.json"
+      },
+      {
+        "label": "Akanksha / JMP《Half filled water bottle》",
+        "url": "https://puzzling.stackexchange.com/questions/87398/half-filled-water-bottle"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M177",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "春耕家书",
+    "surface": "妻子写信说想在院里种菜。丈夫回信谎称院里埋着违禁品，千万别动土。听说警察把院子翻了个遍，丈夫反倒很高兴。",
+    "answer": "丈夫因杀人入狱，没法回家帮体弱的妻子翻地。他在信里编了个让人非查不可的秘密。警察来找东西，一无所获，却把地全翻松了。妻子终于可以直接播种。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_068",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1146"
+      }
+    ]
+  },
+  {
+    "id": "M178",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "知情的侦探",
+    "surface": "侦探明明能证明这个男人没犯下眼前的命案，却故意把证据藏了起来。他一直坚信自己在替死者讨公道。",
+    "answer": "几年前侦探查过另一桩命案，认定凶手就是这个男人，但法庭判他无罪。这次侦探隐瞒了能洗清嫌疑的证据，想让他为旧案坐牢。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 173",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1040"
+      }
+    ]
+  },
+  {
+    "id": "M179",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "成亲后才想见面",
+    "surface": "侠客阿强和飞贼阿珍相伴闯荡江湖，连婚礼都办过了。阿强提出想见她一面，阿珍却聊起了山里的爷爷。等她说完想请阿强帮的忙，阿强立刻断了联系。",
+    "answer": "两人是武侠网游里的夫妻。阿强想约她线下见面，她却说爷爷卖不掉茶叶，要他掏钱买茶。阿强怀疑自己遇上了借恋爱卖茶的骗局，拉黑了她。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《情断江湖》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/jianghu-romance.json"
+      },
+      {
+        "label": "五仁瓜子《情断江湖》",
+        "url": "https://ltda.wikidot.com/soup-018"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M180",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "出租车里的遗失物",
+    "surface": "乘客赶去医院，把一件原本想带给医生看的东西遗落在车里。乘客下了车，司机却因此丧命。",
+    "answer": "乘客被毒蛇咬伤，带着蛇想让医生辨认，匆忙下车却把蛇留在了车上。司机被咬后受惊，车辆失控，他死于车祸。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 76",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L458"
+      }
+    ]
+  },
+  {
+    "id": "M181",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "头一次见家长",
+    "surface": "男友是我的大学学长，比我高三届。我们一见如故，早早就谈起了婚事。第一次去他家，他父母只看了我一眼，就坚决要我们分手。",
+    "answer": "我们是亲兄妹。父母当年怕超生影响工作，把我送到乡下亲戚家养，连姓也改了。他们一直资助我，知道我考进了哥哥的学校，正想认回我，没想到我会以这个身份进门。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《见家长》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L7"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M182",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "雨后的重逢",
+    "surface": "妈妈以前走到哪儿都带着我。一场大雨过后，她把我关进了黑屋。再见时她早已面目全非，可听着四周的哭声，我知道我们终于能永远在一起了。",
+    "answer": "我是个洋娃娃，把疼爱我的小主人叫作妈妈。淋湿后我被收进仓库，过了许多年才被人取出来。主人已经去世，大家把我放在她身旁，让我陪她一起下葬。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_018",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L596"
+      }
+    ]
+  },
+  {
+    "id": "M183",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "如愿以偿的囚犯",
+    "surface": "恶魔实现了死刑犯的愿望，他顺利逃出监狱。过了几天，路过某段马路的人都皱着眉头捂住鼻子。",
+    "answer": "他许愿让自己隐形。逃出去后，司机也看不见他，他因此被车撞死。遗体仍然隐形，几天都没人发现，直到街上弥漫着腐臭味。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《死刑犯跟恶魔》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L92"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M184",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "沙漠里的行李",
+    "surface": "沙漠中发现一名从高处坠亡的男子，附近散落着行李。他临死前，手里还攥着半根火柴。",
+    "answer": "旅行团乘热气球穿越沙漠，途中燃料耗尽。扔掉行李仍止不住下坠，众人就抽签决定牺牲谁来减轻重量。他偏偏抽中了那根折短的火柴，被同伴推了下去。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《半根火柴》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L67"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "M185",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "窗上的白雾",
+    "surface": "冬天一早，他发现窗玻璃蒙了一片雾。他伸手去擦，隔着玻璃却看见一张紧贴着自己的脸。雾是从哪边来的？",
+    "answer": "一个小偷正打算从窗户进来，脸离玻璃太近，呼出的热气在玻璃外侧凝成了雾。屋主从里面擦窗，恰好和窗外的人打了个照面。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_130",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1828"
+      }
+    ]
+  },
+  {
+    "id": "M186",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "关灯之后",
+    "surface": "他困得要命，却反复开灯查看卧室。最后他弯腰看了看床底，发现了一具尸体。吵得他睡不着的声音还在继续。",
+    "answer": "他回家时，一个小偷躲进了床底，因过度紧张突发心脏病死了。屋里安静下来后，小偷腕上的表还在滴答作响。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 85",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L512"
+      }
+    ]
+  },
+  {
+    "id": "M187",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "桥上的誓言",
+    "surface": "传说情侣一起走过这座桥，就能白头偕老。几天之内，他牵着不同的姑娘上了桥，两次发的誓一字不差。第二次，话音刚落，一个熟悉的声音回答“如你所愿”。他就这样死了。",
+    "answer": "他每次都许诺相伴到老，还说自己若是变心就不得好死。上次发完誓，第二天他便抛弃了身边的姑娘。姑娘绝望离世，魂魄留在桥上。等他带着新欢重说那句誓言，她就让那句毒誓应验了。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《问心桥》",
+        "url": "https://ltda.wikidot.com/soup-852"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M188",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "一眼数清",
+    "surface": "我把刚取出的一叠同面额新钞递给朋友。他只看了最上面和最下面那两张，就准确地说出一共有四十一张。",
+    "answer": "这叠新钞号码连续，按顺序叠放。首尾两张的编号相差四十，把头尾都算上，正好四十一张。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《一秒数清的钱》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/serial-banknotes.json"
+      },
+      {
+        "label": "BrettFromLA / Spencerkatty《How did he count my money so fast?》",
+        "url": "https://puzzling.stackexchange.com/questions/48674/how-did-he-count-my-money-so-fast"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M189",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "满载出发",
+    "surface": "入侵者开着能量充足的飞船，来到一个没有先进机器的星球。刚到没多久，能量就快耗尽了。第一个走出舱门的人立刻摔死，其余人也没能活下来。",
+    "answer": "这颗星球的引力远超他们熟悉的环境。当地生物靠身体进化适应了它，来客却连站稳都做不到。飞船为了抵抗引力耗尽能量，最终坠毁。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 加隆_korekaranoboku《科技》",
+        "url": "https://ltda.wikidot.com/soup-171"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M190",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "雪墙上的线索",
+    "surface": "有人开车推来一大堆雪，堵住别人家门口就跑了。没有监控，也没人看见司机。屋主只看了看车尾碰过的那片雪，就帮忙找到了车。",
+    "answer": "车倒退时，车牌上凸起的字符在雪里压出了印子。屋主把左右颠倒的字反过来读，认出了车牌号。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《雪堆里的签名》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/snow-license-plate.json"
+      },
+      {
+        "label": "FlanMan / msh210《The case of the pranking snowplow》",
+        "url": "https://puzzling.stackexchange.com/questions/87953/the-case-of-the-pranking-snowplow"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M191",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "越数越多",
+    "surface": "路口的倒计时牌每秒减一，数字由七段灯条拼成。我先看到5，下一秒变成6，再下一秒只亮了顶部一横和右下方的一竖。程序一直正常，怎么回事？",
+    "answer": "实际倒数的是9、8、7。右上方的竖灯条坏了，9少了它就像5，8少了它就像6。轮到7时，三条灯只剩两条能亮了。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《倒数为什么从 5 跳到 6》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/broken-countdown.json"
+      },
+      {
+        "label": "Mike Ball / ColdFrog《The broken crosswalk timer》",
+        "url": "https://puzzling.stackexchange.com/questions/46990/the-broken-crosswalk-timer"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M192",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "门外那一声",
+    "surface": "弟弟刚出门，哥哥就听见门上“咚”了一声。他以为弟弟忘了拿东西，立刻凑过去看，门外却一个人也看不到。",
+    "answer": "有人想进屋偷东西，以为弟弟独居，在门外杀害了他。弟弟倒下时撞响了门，凶手正俯身找钥匙。哥哥从猫眼望出去时，两人都在视线下方。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_066",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1124"
+      }
+    ]
+  },
+  {
+    "id": "M193",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "陌生的乘客",
+    "surface": "杰克坐上出租车，把地址报给司机，还催他快点。没过多久，司机就杀了杰克。他们此前素未谋面。",
+    "answer": "司机一直怀疑妻子有情人，却从没见过对方。杰克急着赶去的正是司机与妻子的住处。司机认定眼前的乘客就是那个情人，妒火之下杀了他。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_138",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1916"
+      }
+    ]
+  },
+  {
+    "id": "M194",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "再小一号",
+    "surface": "试裙子时，女士嫌标着L的那件太大。店员换了件同款的XL，她一试，大小正合适。两件的标签都没贴错。",
+    "answer": "这家店用罗马数字标尺码。L代表50，XL代表40，所以店员拿来的第二条裙子确实更小。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《L 太大，XL 正好》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/roman-dress.json"
+      },
+      {
+        "label": "dr_ / Auribouros《Strange shopping》",
+        "url": "https://puzzling.stackexchange.com/questions/115944/strange-shopping"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "M195",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "海上的死讯",
+    "surface": "男人坐在公园里看报，读到一名女子在海上遇难的报道，还没看完就怀疑她是被谋杀的，心里甚至有了嫌疑人。",
+    "answer": "他在旅行社工作，曾卖给一名男子两张邮轮票。那人给自己买了往返票，给妻子买的却是单程票。报道里遇难女子的姓让他想起那位买票人，怀疑丈夫出发前就没打算让妻子活着回来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_021",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L629"
+      }
+    ]
+  },
+  {
+    "id": "M196",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "数到一千以后",
+    "surface": "“九百九十九，一千！”他浑身湿透。我把耳朵贴在他胸前，问他是不是害羞了。他说没有，战友们都笑了。“一千零一，一千零二……”他又浑身湿透。我再次俯身去听，这次哭着喊“没有，为什么还是没有！”",
+    "answer": "前一次是训练场开放日，他刚做完俯卧撑，满身是汗，我靠在胸前听他的心跳。后一次他跳进河里救人，自己却溺亡了。被战友们拖上岸后，我一边数秒一边抢救他，再也听不到他的心跳。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 夏天《《没有》-夏天》",
+        "url": "https://ltda.wikidot.com/soup-477"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M197",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "生日惊喜",
+    "surface": "五十岁生日那天，他在家门口杀了妻子，想从此换个地方重新生活。刚进家门，听到一声祝贺，他就结束了自己的生命。",
+    "answer": "朋友们早就藏在他家准备惊喜派对。他拖着妻子的遗体进屋时，灯突然全亮了，朋友们一齐欢呼。他意识到罪行已当众败露。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 193",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1160"
+      }
+    ]
+  },
+  {
+    "id": "M198",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "第三次低头",
+    "surface": "第一次低头，她听见雷雨声。第二次低头，她怨恨自己的父母。第三次低头，她看着对面的男人，心里想，既然无缘，何苦彼此折磨？后来听说他死了，她却恨不得去阴间再见他一面。",
+    "answer": "这是场包办婚礼。她先拜天地，再拜高堂，最后和新郎对拜。眼前的陌生人和她一样，都是被迫成亲的。后来去世的那个“他”是她原来的心上人。两人一直思念彼此，他相思成疾，没能等到重逢。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 狂妄之人_Gllaxan《无缘》",
+        "url": "https://ltda.wikidot.com/soup-648"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M199",
+    "difficulty": "medium",
+    "kind": "变格",
+    "title": "再试一次",
+    "surface": "他曾经靠炒股一夜回到起点，随后几乎买什么都涨。可从某一天起，他再也猜不中行情。巨额财富即将化为乌有时，他想再回起点一次。这一次，他真的死了。",
+    "answer": "上辈子他炒股亏光家产，结束生命后却带着记忆重活了一次。凭着记得的行情，他很快发了财。过了上辈子去世的那一天，他再也没有未来的记忆可用。重新背上巨债后，他以为还能重来，结果再也没醒来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 田园企鹅_TWQE《生财之道》",
+        "url": "https://ltda.wikidot.com/soup-417"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "M200",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "门口的黑影",
+    "surface": "夜里我在公厕门口看见一个手里拿着东西的男人，身后拖着一道黑影。第二天警察问我，既然看到了死者，怎么没报警？",
+    "answer": "我当晚把地上的人影当成了那个男人的影子。经警察提醒，才想起那里当时根本没有能投出那道影子的灯光。地上的黑影其实是一具尸体。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_015",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L156"
+      }
+    ]
+  },
+  {
+    "id": "M201",
+    "difficulty": "medium",
+    "kind": "本格",
+    "title": "热闹的送行",
+    "surface": "一家游客离村出海时，村民热热闹闹地去送行。几天后，船独自漂了回来，全村人却像没看见似的。",
+    "answer": "偏僻的村庄信奉海神。村民办的送行仪式其实是一场献祭，那家游客就是牺牲者。大家早知道他们有去无回，看见空船自然没有意外。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_112",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1630"
+      }
+    ]
+  },
+  {
     "id": "H001",
     "difficulty": "hard",
     "kind": "本格",
@@ -2398,5 +5734,1661 @@
     "title": "无字墓碑",
     "surface": "碑上每出现一个名字，世上最后一个记得此人的人就会忘掉他。我看着母亲的名字逐渐显现，赶紧把自己的名字刻在下面。第二天母亲的名字消失了，我的却还在。",
     "answer": "只有没人再共同记得某人时，碑才会自动落款。我把自己的名字刻成“某某的孩子”并请守墓人念出来，他因此认识了我母亲的故事，世上重新有两个人记得她。她的字迹退去，我手刻的名字却不会自己消失。"
+  },
+  {
+    "id": "H101",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "不会说谎的日记",
+    "surface": "背包里有七张发黄的日记，日期都没了，纸边留着好几排装订孔。\n① 妈妈提前带我去游乐园过十八岁生日。她是不是看穿我了？\n② 爸爸又在吼妈妈。好怕。他们还当我听不懂。\n③ 爸爸说妈妈跑了，连我也不要了。呵。\n④ 妈妈对着一个板着脸的叔叔哭。她也有秘密。\n⑤ 好几天没见爸爸了。这样倒好。\n⑥ 妈妈也没了。我抱着小兔子。\n⑦ 肚子好饿。爸爸来接我了。我不想去。\n这家人后来怎么了？",
+    "answer": "第一层 · 留意年龄和语气\n快满十八岁的人为什么有时说话像个小孩？只看这几页，很容易把叔叔当成妈妈的情人，猜爸爸发现后杀了妈妈，独自逃走。这正是凶手想造成的误会。再提示大家，纸边的针孔说明有人反复拆订过日记。\n\n第二层 · 试着重排日记\n把⑤放到④前面。爸爸先消失，叔叔会不会是为了救妈妈杀了爸爸，随后带她远走？这是妈妈希望别人相信的故事。再给一条线索，七页都出自同一个人，却有两种笔迹。\n\n第三层 · 还原真相\n顺序是②③①⑤④⑥⑦。写日记的孩子从小有智力障碍。爸爸每次对妈妈动手，孩子心里都会出现一个冷静的“我”来保护她。后来，只要妈妈在身边，另一个“我”就能醒来。\n那天妈妈逃出家门，爸爸说她不要这个孩子了。另一个“我”趁自己还清醒，杀了爸爸，打乱了当时写好的日记，抱紧玩具兔等妈妈回来。\n妈妈看懂了日记，提前给孩子过了最后一次生日。那位叔叔是警察。妈妈为孩子顶罪，临走把钱藏进兔子里，又把前五页拆开重订。\n⑥⑦是后来补写的。妈妈走后，另一个“我”再也没有出现。孩子带着兔子和日记流落街头。风雪夜里，他在弥留之际看见了幻觉中的爸爸来接他。"
+  },
+  {
+    "id": "H102",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "踩影子",
+    "surface": "小时候和小艺玩踩影子，她总要比我多踩一下。多年后她来信诉苦，约我去后山。我说自己太忙，没去。后来林子里发现了一具无头女尸，衣襟染满了血，大家都说是小艺。七天后的月夜，我脚下的两道影子又玩起了儿时的游戏。",
+    "answer": "讲故事的是小艺。她正冒充童年的玩伴，用玩伴的口吻讲过去的事。两人其实都去了后山。\n\n小时候谁踩到对方的影子，谁就能提一个要求。小艺总要多赢一次，让玩伴欠着她一个愿望。后来她债台高筑，约玩伴到后山，想用这个愿望借钱。玩伴拒绝了，小艺便杀了她。死者身上的血衣、证件和欠条都属于小艺。她想让大家相信死的是自己，换个身份生活。\n\n玩伴临死前踩中了小艺的影子。这次轮到小艺欠她一个愿望。七天后，没了头的影子回来讨债。她开不了口，小艺也踩不到她的影子，这场游戏再也停不下来。"
+  },
+  {
+    "id": "H103",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "一个人的火锅",
+    "surface": "一个男人独自来吃火锅。服务员不小心溅出一点汤，他却大喊：“你烫着我妻子了！”一番争执后，服务员怀疑他贩毒，报了警。",
+    "answer": "今天是亡妻的生日，男人带着她留下的玩偶来吃两人常吃的火锅。热汤溅到了对面座位上的玩偶。争执中玩偶破了，白色粉末撒了一地。服务员误当成毒品，里面装的其实是妻子的骨灰。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_105",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1553"
+      }
+    ]
+  },
+  {
+    "id": "H104",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "早上的电梯",
+    "surface": "周一早上，我迷迷糊糊地进了电梯，准备去上学。电梯却往上走。等门再次打开时，我才知道自己恐怕再也去不了学校了。",
+    "answer": "我忘了按一楼。楼上一名女孩遇害前曾按电梯求救，电梯便先去了她那层。开门时女孩已倒在血泊中，凶手听见动静回过头来。我急着关门，一只沾血的手却伸进了门缝。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_048",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L926"
+      }
+    ]
+  },
+  {
+    "id": "H105",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "桥上换了人",
+    "surface": "传说守桥的老婆婆每隔九十九年就能投胎一次。他看着桥上换了一位又一位老婆婆，却去找阎王讨公道。结果，他被罚永远守在桥头，反倒很高兴。此后每逢她转世，他都能去人间见她一次。",
+    "answer": "他是白无常，看得见躯壳下的魂魄。他发现历任孟婆竟是同一个灵魂。每到转世之期，阎王只让她忘记前尘，换副身躯继续守桥，她的魂魄也越来越虚弱。他为她抗争，受罚接替了她。她终于能真正投胎为人，死后再入轮回。他始终记得她，还向阎王讨到一个例外。每一世，他都能离开桥头去人间看她一次。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 无情雨_wuqing yu《奈何缘》",
+        "url": "https://ltda.wikidot.com/soup-983"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H106",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "又是大年初一",
+    "surface": "十二岁那年春节，我对着流星许了愿。后来我在梦里考上大学，结婚生子，醒来总有人祝我新年快乐。儿子问我，怎么每逢春节就闷闷不乐？七十四岁再见流星，我只求把当年的心愿收回。",
+    "answer": "小时候我盼着天天过年。愿望成真，我每次醒来都到了下一年的大年初一，其余日子只能在梦里旁观。亲人离世时我连手都握不到，妻儿对我也像陌生人。流星让我回到十二岁的大年初二，代价是往后再也过不了初一。我终于能亲自陪家人度过平常日子。临终那晚，除夕的钟声响起，我又听到了一声新年快乐。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 燃月《一天又一天，一年又一年》",
+        "url": "https://ltda.wikidot.com/soup-800"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H107",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "街上的陌生女人",
+    "surface": "我在街上卖力地“工作”，一个看上去疯疯癫癫的女人突然扑了过来。爸爸把我抱回了家。我却知道危险已经跟到家门口了。",
+    "answer": "我被人拐走，被迫在街头乞讨。所谓爸爸是拐走并折磨我的人，那个女人才是苦苦找我的亲生母亲。她认出了我，追来报复，杀了拐走我的男人。真正面临危险的是他，我终于能回家了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_043",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L871"
+      }
+    ]
+  },
+  {
+    "id": "H108",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "通知书背面",
+    "surface": "第三次评估不合格，学校通知我上完最后一堂课就得转学。通知背面有人用我的笔迹写着“别进地下室第三间”。隔天字消失了，换成了印刷体的“你已报名”。我推开那扇门，看到了自己的尸体，连左手无名指上的旧疤都一样。",
+    "answer": "学校会用克隆人取代连续三次不合格的学生，连记忆和旧伤疤也一起复制。死去的是上一个我，临死前给我留下了警告，学校却把它抹去了。我以为自己还记得小时候被玻璃划伤的那天，其实那些记忆也是继承来的。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 一个仰望星河的人0_look at the stars 0《瓶中信》",
+        "url": "https://ltda.wikidot.com/soup-467"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H109",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "神医的代价",
+    "surface": "姐姐求神医救活了死于车祸的弟弟。从此弟弟再也没长高，姐姐还活着，却再也走不了。后来，弟弟得到一个软绵绵的娃娃。",
+    "answer": "神医能召回弟弟的灵魂，却无法复原他碎掉的骨头。他从姐姐身上挑出合适的骨头给弟弟，换来的骨头不会随他长大。姐姐失去了骨骼，只剩下意识，神医把她变成了那个娃娃。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《神医》",
+        "url": "https://ltda.wikidot.com/soup-083"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H110",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "一号和二号",
+    "surface": "一觉醒来，我又什么都不记得了。手里的纸条提醒我千万别信一号。床边的男人自称二号，恭敬地向我问好。我问一号在哪儿，他指向地上那个一动不动的人。",
+    "answer": "原主人每天醒来都会失忆，买了两个仿生管家照顾自己。一号有了取代主人的念头，主人察觉后写下警告。一号杀了他，让二号把地上的主人认成一号，又让自己每晚清空记忆。醒来攥着纸条的“我”，恰好就是一号。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_028",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L299"
+      }
+    ]
+  },
+  {
+    "id": "H111",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "来回两道印",
+    "surface": "司机死在停着的车里。有人沿着两道轮印来到车旁，又沿原路离开。凶手一直没站起来。",
+    "answer": "司机曾经撞伤一个人，又驾车逃逸。伤者记住了车牌，从此只能坐轮椅。后来他找到了肇事司机并杀了他，留下的轮印来自轮椅。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 24",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L146"
+      }
+    ]
+  },
+  {
+    "id": "H112",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "朝星星的方向",
+    "surface": "我出生在战乱年代，父亲离家时甚至还没见过我。多年后，我也向孩子们告别，踏上那条向北的路。家人都问我，这么做值得吗？一路上我走得直发抖，夜里总望着北极星。走到那座碑前，我终于明白父亲为什么要走了。",
+    "answer": "我叫星星，父亲在我出生前便随队长征，再也没回来。我一直以为他抛下了我们。八十岁那年，我跟着旅行团重走长征路，腿脚早已不听使唤。走到无名英雄纪念碑前，看着一家家来献花的老老小小，我才懂得父亲和那些牺牲在路上的战士，盼的就是下一代能在和平中长大。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 朝夕_gnoh《星星 · 第二视角》",
+        "url": "https://ltda.wikidot.com/soup-935"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H113",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "碰不得的左手",
+    "surface": "男孩考试总拿第一，却不许别人碰他的左手。一次同学抓了他一下，他气得跟人打架，连竞赛都错过了。长大后，他渐渐变得平庸。临死前，他最后悔的竟是自己太晚才舍弃那只左手。",
+    "answer": "他用右手握住左手就能预见未来，别人一碰左手，这本事就会暂时失效。他从小靠预先看到试卷拿高分。题目越来越难，光知道题也答不出来了。他舍弃左手，逼自己放弃这种能力，却发现自己连谋生的本事都没学会，绝望之下结束了生命。他后悔没早点放弃走捷径。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《没有未来的人》",
+        "url": "https://ltda.wikidot.com/soup-652"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H114",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "重见光明那天",
+    "surface": "灾难过后，全人类都失明了。两年后，我突然又能看见了。正想向大家宣布这个好消息，读到一句话，我立刻捂住了嘴。",
+    "answer": "新政府把恢复视力的人当作异类，秘密抓去研究。先前逃出来的人到处写下“千万别让他们知道你看得见”。这句警告只有复明的人才能读到，也就能避开追捕。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《视力》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L147"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "H115",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "先北后南",
+    "surface": "我们本来要抢在人前往南走，却费了好大力气把一批物资运回北边。几周后，我们重新向南出发。最后，全世界都为我们欢呼。",
+    "answer": "两支探险队都想第一个抵达南极点。对手已经领先太远，我们便把他们留在沿途供返程使用的补给运回北边的起点。等我们再次南下，对方已因缺少补给在归途中遇难。我们埋了他们，撤掉他们的旗帜，冒领了首次到达南极点的荣誉。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 哇袄_Woahhhh《海狮的短汤合集 1 · 第 5 题》",
+        "url": "https://ltda.wikidot.com/soup-375"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H116",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "门边的符号",
+    "surface": "留学回来，家门旁多了个叉，擦掉又出现了。夜里隔壁的动画片吵得我没法工作，我过去敲了门。第二天，叉变成了圈。邻居刚一开门，我就知道大事不好。",
+    "answer": "楼下的孩子被高处落下的东西砸死。父亲找不到肇事者，把怨气撒向整栋楼的住户。叉标的是空屋或已经报复过的人家，圈标的是他接下来要找的人。我在国外时，他一直以为我家没人。昨晚那次敲门让他知道我回来了，第二天他把我拖进了屋。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_017",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L585"
+      }
+    ]
+  },
+  {
+    "id": "H117",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "隔壁的舞曲",
+    "surface": "车祸住院后，他天天听到隔壁传来舞曲，还能透过墙上的小孔欣赏舞姿。最后一晚，孔里只剩一片红。出院时护士说起隔壁的舞者，他吓得说不出话来。",
+    "answer": "舞者曾在演出中头朝下摔落，眼睛因伤变得通红。她一周前就去世了，之后男人每天看到的都是她的亡魂。最后那片红，是她也把眼睛凑到了小孔前。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_111",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1619"
+      }
+    ]
+  },
+  {
+    "id": "H118",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "又是一个弟弟",
+    "surface": "她再次怀孕后，儿子自尽了。遗书里说，等弟弟出生，她还会再失去他一次。母亲看到这里崩溃了。",
+    "answer": "她为独占富商的家产，曾把原配的儿子害死，伪装成意外。那个孩子转世成了她亲生的儿子，如今又要投胎回来，让她一遍遍经历丧子之痛。",
+    "sources": [
+      {
+        "label": "LatEval · 中文题库 · ID 50",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/chinese.json#L302"
+      }
+    ]
+  },
+  {
+    "id": "H119",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "车厢里的三个字母",
+    "surface": "列车上，负责看守珠宝的施密特遇害。他临死前写下了“elf”。乘客名单上没有这个名字，警方却能借此找到凶手的铺位。",
+    "answer": "施密特和同伙合谋偷走珠宝，随后被同伙灭口。他不知道同伙订票用的假名，但知道对方住十一号铺。德语里的 elf 就是十一。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 53",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L320"
+      }
+    ]
+  },
+  {
+    "id": "H120",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "昨天是不是着火了",
+    "surface": "老师重回废弃的教室，发现一个男孩在欺负坐轮椅的同桌。男孩慌忙说，是妈妈吩咐的。老师刚把女孩扶起来，她就问了一句“昨天是不是着火了？”男孩的妈妈拼命想阻止他听下去。",
+    "answer": "一年前全班都死于火灾。男孩当时想推着女孩一起逃，没能成功。两人的骨灰混在一起，母亲招回儿子的魂时也带回了女孩。只要想起自己的死，魂就会消散。女孩记性极好，总会回想前一天的事，母亲便逼儿子不断欺负她，让她顾不上回忆。老师一解围，女孩就想起了大火。母亲情急之下害死老师，儿子还是想起了一切，魂魄消散了。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 风止雨霁_fzyj《三年五班》",
+        "url": "https://ltda.wikidot.com/soup-759"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H121",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "远嫁的人鱼",
+    "surface": "人鱼公主救起了落海的王子，和他相爱，跟他回了国。没过多久，王宫传出王子的死讯。那条关于人鱼的传言，终于没人敢信了。",
+    "answer": "王后当年因怨恨让许多人失去了双腿。他们听信吃下人鱼就能在海中生活的传言，想吃掉公主，王后也向王子下了命令。王子为保护爱人牺牲了自己，临终前留下人鱼肉有毒的假消息。众人以为他因此丧命，放过了公主。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_036",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L794"
+      }
+    ]
+  },
+  {
+    "id": "H122",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "三后面是几",
+    "surface": "幼儿园里，有个女孩每次数到三就直接跳到七。她说妈妈就是这么教的。我特地去家访，回来后也跟她说，三后面就是七。",
+    "answer": "女孩带我去了医院。那时是三月，妈妈病重，恐怕等不到女儿七月的生日。为了能陪孩子再过一次生日，她才编出三后面就是七的说法。我也愿意帮她守住这个小小的谎言。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_042",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L860"
+      }
+    ]
+  },
+  {
+    "id": "H123",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "雨中的侧脸",
+    "surface": "男人拉着大箱子出门，碰见妻子，兴冲冲地和她说了几句。忽然他盯着她的侧脸，低头看表，又望了望门外的大雨。随后他匆匆离开，再没回来。",
+    "answer": "他和妻子的双胞胎姐姐有私情，姐姐总在脸侧画颗痣让他辨认。当天他把屋里脸上没痣的女人当成妻子，杀了她，带着装有遗体的箱子出门。他起初以为门外的是姐姐，可这张脸也没有痣。正值妻子下班，他才明白，姐姐画的痣早被雨冲掉了，自己认错了人。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_028",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L706"
+      }
+    ]
+  },
+  {
+    "id": "H124",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "最后一阵笑",
+    "surface": "婴儿哭了两声就死了。路人打招呼说“早啊”，也死了。我苦练两次，终于敢说“我爱你”。后来仇人抢走爱人，我冲他喊“我要你”，他大笑五声，死了。",
+    "answer": "这里每次发声都不能超过自己等级允许的字数，超出就会死。普通人只能发一个音，我苦练后能说三个字。本想喊“我要你死”，说到第三个字只好停住。仇人误以为我在表白，笑出了五声，可他的上限只有四个。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜《反派往往都会死于话多》",
+        "url": "https://ltda.wikidot.com/soup-129"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H125",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "散场后的木屑",
+    "surface": "马戏团里两个靠个子矮出名的演员，团里只打算留一个。更矮的那位已经保住了饭碗，却在家中结束了生命，地上满是木屑。",
+    "answer": "留下的演员双目失明，平时靠家里的家具判断自己的身高。竞争对手悄悄把家具的腿都锯短了。他摸到熟悉的桌椅都矮了一截，以为自己突然长高了，绝望地认定工作再也保不住了。",
+    "sources": [
+      {
+        "label": "TurtleBench · 《马戏团》",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/b8fb15b4246755902c5f9562afcbc0e37a68703e/chinese/staging/stories.json#L102"
+      },
+      {
+        "label": "原题许可 Apache 2.0",
+        "url": "https://huggingface.co/datasets/Duguce/TurtleBench1.5k/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
+    "id": "H126",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "松树旁的白墙",
+    "surface": "女儿说山上有座庙，想进去看看。过了好一阵，爸爸去叫她回家。推开庙门，四面雪白，正中只有一棵松树。女儿去了哪儿？",
+    "answer": "山上的庙早已拆得只剩门面，后面便是悬崖。那天大雾，父女俩都把围着松树的白雾当成了白墙。女儿朝“墙”走去，失足坠崖身亡。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_058",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1036"
+      }
+    ]
+  },
+  {
+    "id": "H127",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "狼和羊的晚饭",
+    "surface": "一群羊和两只狼一起吃饭。羊吃草，狼吃鸟。羊一再挑衅，狼却低头加快了吃饭的速度。最后羊死了，狼跑了。",
+    "answer": "“羊”是吃素锅的一家人，“狼”是邻桌吃鸡汤锅的两名在逃凶犯。孩子屡次去捣乱，家人还出言辱骂，两个男人只想赶快吃完离开。孩子又往他们锅里吐口水，二人被激怒，杀害了一家人后逃走。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_113",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1641"
+      }
+    ]
+  },
+  {
+    "id": "H128",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "不会下棋的挑战者",
+    "surface": "他只认得国际象棋的棋子，却敢同时挑战八位高手，四盘执白，四盘执黑。赢一盘得两分，和棋得一分，输棋不得分。只要能在棋盘间来回走动，对手肯等他落子，他就能稳拿至少八分。",
+    "answer": "他把自己执黑、执白的棋局两两配对。先看一位高手的白棋怎么走，照搬到另一盘，再把那位高手的黑棋回应搬回来。每一对其实是两位高手在对弈，他要么一胜一负，要么两盘都和，每对都能得两分。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《不会下棋的八分》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/copied-chess.json"
+      },
+      {
+        "label": "user3453281 / singletee《Houdini versus the chess masters》",
+        "url": "https://puzzling.stackexchange.com/questions/8722/houdini-versus-the-chess-masters"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H129",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "玄关的三颗糖",
+    "surface": "小夜独自住在凶宅，每晚回家都在鞋柜上放三颗奶糖。一天她推开门，发现客厅里倒着一具男尸。角落里那个面目狰狞的怪物抬手指向她身后。小夜没有逃跑，一个月后，她在鞋柜上发现了一只糖纸折成的千纸鹤。",
+    "answer": "小夜看得见鬼，角落里一直住着一个喜欢奶糖的小女孩。那晚，逃犯重返案发现场，打算袭击小夜。女孩变成可怕的模样保护她，逃犯因此丧命。女孩指的是小夜身后的鞋柜。小夜把三颗糖放进她手心，她终于笑了，身影慢慢消散。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · Nana_20774《阴阳眼》",
+        "url": "https://ltda.wikidot.com/soup-549"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H130",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "隔壁没人应门",
+    "surface": "我每天盼着隔壁的她能多看我一眼。那天她去敲我的房门，我没开。她回来躺下，忽然低头和我四目相对，说：“幸好你没在自己家。”",
+    "answer": "我一直偷看她，还趁她出门闯进她家。她突然回来，我只得躲在床下。她早已察觉我的窥探，这次发现家里有人动过东西，就去隔壁找我算账。敲门没人应，她回来一探床底，果然找到了我。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_094",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1432"
+      }
+    ]
+  },
+  {
+    "id": "H131",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "洒出来的礼物",
+    "surface": "丈夫精心挑了一瓶香水送给妻子。第二天丈夫就死了。后来妻子想扔掉这份礼物，香水却洒了出来，她一下子崩溃了。",
+    "answer": "妻子多年前杀过人，在她的记忆里，这款香水的味道总和当时的尸臭交织在一起。丈夫无意中挑中了这个味道，她却认定丈夫已经知道往事，便杀了他。香水洒开，熟悉的气味又让她想起两桩命案。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_107",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1575"
+      }
+    ]
+  },
+  {
+    "id": "H132",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "升上天的岛",
+    "surface": "两座岛隔着深沟，向来靠船往返。天外传来一句话，对岸整座岛升到了头顶，船却落了下来。岛上居民改用长绳吊运货物。后来天外又响起一声呵斥，天塌了。",
+    "answer": "两座岛活在学生上课偷画的世界里，深沟是摊开的笔记本中缝。同桌问他在画什么，他竖起左半本挡住画，两页从平放变成直角，左岛跟着纸页升起，水和船却往下落。老师一声呵斥，他赶紧合上本子。对右岛的居民来说，头上的天就这么压了下来。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《天塌之前》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/falling-sky.json"
+      },
+      {
+        "label": "妄想摘星辰（WXmirage）《忧天》",
+        "url": "https://ltda.wikidot.com/soup-158"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H133",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "擦不掉的红色",
+    "surface": "三年前的雨夜，我失去了妹妹。一个月前，我从咖啡馆的窗户望见一个撑红伞的人，伞和我送妹妹的一样。次日，替我摆平过麻烦的律师被发现遇害。如今我甚至能在咖啡杯里看见那抹红，怎么擦都擦不掉，就像当年后视镜里最后那一眼。",
+    "answer": "当年我酒驾，害死妹妹，却在律师帮助下把事故责任推给了她。后来律师不断勒索我，一个月前我杀了他。慌忙离开时，我把玻璃上的人影和红色反光错看成了撑伞的人。从那以后，恐惧和自责让我一次次看见那把红伞。那抹红来自记忆，当然擦不掉。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 一个仰望星河的人0_look at the stars 0《血色倒影》",
+        "url": "https://ltda.wikidot.com/soup-461"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H134",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "红绳与玉镜",
+    "surface": "新娘在一间农舍里被活活吓死，颈上缠着红绳。十年后，少年从她留下的玉镜里看见了婚礼当晚的绣楼和一张可怕的脸。他三次回到那晚，先是隔窗警告她，接着扔掉红绳，最后索性带她离开绣楼。镜子碎了，他才知道自己做错了什么。",
+    "answer": "碎镜里那张狰狞的脸正是少年自己。新娘眼里，反复出现的怪人先在窗外尖叫，又破窗抢走红绳，最后还把她掳到一间陌生的农舍。红绳是恐惧的化身，丢了也会重现。她临死前最害怕的鬼，恰恰是来救她的少年。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 小怪兽_xiaoguaishou91《红绳劫》",
+        "url": "https://ltda.wikidot.com/soup-301"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H135",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "回家总要多等一会儿",
+    "surface": "我上下班都随到随坐，不看时刻表。能搭的电车每条线都是十分钟一班，来回一样准点。日子一长，我却发现上班时平均等车的时间比下班时短得多。",
+    "answer": "家门口是两条线的共用站，车次错开五分钟，坐哪条都到公司附近。公司那头两条线却停在互相看不见的两个站，回家得先选一站。早上五分钟有一班可搭，晚上就只能等十分钟一班的车。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《下班总要等更久》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/return-trams.json"
+      },
+      {
+        "label": "Swiss Frank / konvas《Mysterious Trams》",
+        "url": "https://puzzling.stackexchange.com/questions/71488/mysterious-trams"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H136",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "暑假的纪念品",
+    "surface": "我明明忙得要命，还是答应和他出去比赛。他骑车比我快了一步。后来，在他父亲的允许下，我取走了一份纪念品，突然就不忙了。",
+    "answer": "我的暑假作业还没写完。好友骑车领先，回头看我时出了车祸，没能活下来。葬礼后他父亲让我挑点东西留念，我挑了他早已做完的暑假作业，把名字换成了自己的。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_092",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1410"
+      }
+    ]
+  },
+  {
+    "id": "H137",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "来迟的寻宝人",
+    "surface": "我赶到宝藏旁时，一个老人正带着财宝离开。地上有九具尸体，五人穿得和我一样，四人穿得和老人一样。每一组里的人都相差十五岁。其实来寻宝的只有两个年轻人。",
+    "answer": "我和对手死后会回到稍早所在的位置，每次老十五岁，忘掉被杀的经过，尸体却留在原地。我们为了独占财宝反复杀死对方，谁也认不出变老的对手。对手复活四次成了老人，我第五次死去时再也没能复活。最后看到这一幕的是我的魂魄。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 狂喜蘭舞_truthfulness《看看你后面》",
+        "url": "https://ltda.wikidot.com/soup-173"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H138",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "冰块和碎玻璃",
+    "surface": "人行道上散落着冰块和碎玻璃。一次误会让三个男人送命，其中一人在楼上，另外两人死在楼下。",
+    "answer": "丈夫回家见到陌生男表，以为妻子的情人刚跑下楼。他把冰箱从窗边推下，砸死了无辜的路人，自己也因过度用力突发心脏病身亡。真正的情人一直藏在冰箱里，跟着冰箱一起摔死了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 192",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1154"
+      }
+    ]
+  },
+  {
+    "id": "H139",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "红衣和黄衣",
+    "surface": "红衣和黄衣曾经分吃一根玉米，对着夜空发誓永不分开。战火燃起，一个在明处建功，一个在暗处做事。重逢时红衣痛哭，黄衣无言。红衣杀了黄衣，自己也没能活下来。战后两人却都成了烈士。",
+    "answer": "红衣上了前线，黄衣受命潜伏在敌营。重逢时，他只看到曾经最亲近的姑娘站在敌人那一边。她又不能当众说破自己的身份。红衣误以为她背叛了他们，亲手杀了她，随后也在战斗中牺牲。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 流子_FightingRyukoo《原色》",
+        "url": "https://ltda.wikidot.com/soup-369"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H140",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "楼下的彩灯",
+    "surface": "余震不断，墙上全是裂缝。妻子说口渴，他刚走去倒水，卧室里就响起警报。几分钟后，警报声越来越弱，他抱着妻子下了楼。直到楼房倒塌，临街店面的彩灯熄灭，他才哭了。",
+    "answer": "妻子靠呼吸机维持生命。警报响起，他以为地震导致整栋楼停电，机器的备用电只能再撑几分钟。他陪妻子走完最后一程，抱着她离开。楼塌时彩灯才灭，他这才意识到，先前整栋楼还通着电。妻子知道他不肯独自逃生，才借口要水支开了他，主动放弃了维持生命的治疗。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《我愿意》",
+        "url": "https://ltda.wikidot.com/soup-792"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H141",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "迟到的团圆",
+    "surface": "每年只有一天能回去和家人团聚。眼看别人一个个回去了，我却连通道都进不去。午夜钟响，女儿在路上看着我的照片，懊恼自己忙忘了。几天后我终于见到了她，却知道自己快要彻底消失了。",
+    "answer": "女儿和我吵架出走，我在找她的路上死于车祸。每年中元节，只有活着的亲人对着照片召唤，亡魂才能回家。女儿得知死讯后想向我道歉，却错过了时辰。她边走边看照片，也遭遇车祸，抢救几天后离世。我们在阴间重逢，可她是世上最后一个记得我的人。阳间再没人记得我，我的魂也就留不住了。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 空白《团圆》",
+        "url": "https://ltda.wikidot.com/soup-961"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H142",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "衙门前的鼓",
+    "surface": "丈夫失踪多日，女人终于决定去县衙报案。刚走到鸣冤鼓前，她就瘫在了地上。直到县令落网，她才明白丈夫为何失踪。",
+    "answer": "丈夫是鼓匠，曾与县令勾结，拿遇害囚犯的皮制鼓。两人分赃不均，丈夫扬言告发县令，反被灭口。女人在鼓面上认出了丈夫独有的胎记。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_078",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1256"
+      }
+    ]
+  },
+  {
+    "id": "H143",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "等错了声音",
+    "surface": "上一刻我还站在异国的街头，脚边躺着许多死者。再睁眼，我回到了自己的卧室。我掐了自己一下，放心地出门了。害死上司夫妻后，我盯着钟等那个熟悉的声音。时间到了，响起来的却只有警笛。",
+    "answer": "我每晚入睡后都会以别人的身份四处活动，感觉不到疼，一直以为自己在做梦。其实我每晚会随机附到真人身上，异国街头的人真是我杀的。那具身体也死了，我又恰好附到了自己身上，掐着不疼，就以为还能胡来。往常叫醒我的闹钟在家里响，我却在上司家，醒来也回不到床上。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 夏天_summer_XIA《《声音》-夏天》",
+        "url": "https://ltda.wikidot.com/soup-557"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H144",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "从来没亮过",
+    "surface": "男人承认自己杀了人。警察问他为什么，他翻来覆去只说一句：“从来都没亮过。”他一直在等什么？",
+    "answer": "死者是他痴迷的偶像。他在送出的礼物里偷偷放了摄像头，满心期待能看到偶像的日常。画面始终漆黑，他才明白对方连包装都没拆。觉得自己受了羞辱，他竟杀害了偶像。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_059",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1047"
+      }
+    ]
+  },
+  {
+    "id": "H145",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "漂走的铃声",
+    "surface": "一根绳子断了。铃声照常响起，岸上一个每天来散步的男人却因此坠崖身亡。",
+    "answer": "男人看不见，平日靠海上浮标的铃声估计自己离崖边有多远。固定浮标的绳子断了，浮标向外漂走。他听见铃声比往常远，以为前面还有路。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 199",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1196"
+      }
+    ]
+  },
+  {
+    "id": "H146",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "月下的愿望",
+    "surface": "我夜夜在月下习武，想去边关。及笄那天，一道圣旨让我再也去不成了。后来我带着万民闯进宫殿，坐上龙椅。眼前一湿，宫殿碎了，我才发现自己还站在槐树下。",
+    "answer": "我被选进宫，皇帝却把自己大兴土木的罪名推给了我。百姓要除掉我这个祸水，我又怕反抗会连累家人，最终被赐死。起兵成功、万民拥戴，全是临死前站在槐树下的一场幻想。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 江南_jiangnan-520《望》",
+        "url": "https://ltda.wikidot.com/soup-419"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H147",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "山顶的耳语",
+    "surface": "我对山顶上的恋人表明心意。她拥抱我，说也爱我，又轻声补了一句话。她伸手一推，我脚下一空。我害怕极了，却没有怪她。",
+    "answer": "很久以前，我曾在网上预约一场让自己丧命的“意外”。迟迟没有动静，我以为那是骗局，后来谈起恋爱，也重新有了活下去的念头。她最后说的是：“可你当年的预约，取消不了。”",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_123",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1751"
+      }
+    ]
+  },
+  {
+    "id": "H148",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "阎王的疑案",
+    "surface": "鬼差把一个寿数已尽的魂带回地府，几天后它又出现在人间。抓了几回都一样。没人放它走，生死簿也没记错。阎王亲眼看了一次修理过程，才恍然大悟。",
+    "answer": "有魂的是个能独立思考的人工智能。每次被勾魂，主人以为电脑坏了，便在新机器上恢复完整的意识备份。在这个世界里，恢复这份意识就能把同一个魂召回人间。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《抓不完的同一个魂》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/backup-soul.json"
+      },
+      {
+        "label": "瑞颜（RuiYanRY）《聊斋 · 缉魂》",
+        "url": "https://ltda.wikidot.com/soup-578"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H149",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "第二天的婚礼",
+    "surface": "邻居叔叔到学校接我，说妈妈生病了。他给了我一颗糖，安慰我别害怕。第二天，我就出嫁了。",
+    "answer": "妈妈生病是骗我离校的借口，那颗“糖”让我失去了意识。邻居害死了我，把我的骨灰卖给了另一家人。第二天他们为我和一个已故的男孩办了冥婚。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_010",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L508"
+      }
+    ]
+  },
+  {
+    "id": "H150",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "萝卜汤和天气预报",
+    "surface": "每天的天气预报都一样，晚间广播总在同一个字上响起杂音。直到有一夜，天空比往常亮了些。我第一次问妈妈：“我真的喜欢萝卜汤吗？”那晚，卫生院的车提前来接我了。",
+    "answer": "外星人把人类圈养在仿造的村子里。天气和广播都是预设的，一次灯光失误引起了我的怀疑。所谓妈妈是饲养员，明知我吃萝卜会过敏，仍为改变肉的味道喂我喝汤。她听出我已经起疑，提前叫来屠宰车，结束了我的生命。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 薯片《真相》",
+        "url": "https://ltda.wikidot.com/soup-065"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H151",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "初见前的秘密",
+    "surface": "他把初识前我每天做的事说得分毫不差，我信了他，嫁给他。后来我却拿同一件事指控他跟踪我。同事也替我作证。等律师说能离婚了，我高兴地请律师吃晚餐。",
+    "answer": "上一世，丈夫中了巨奖，我为独吞奖金害死了他。他不知道真凶是谁，重生回到二十五岁，凭对我生活习惯的了解再次赢得我的信任。开奖前他买下了和上次一样的号码，说自己肯定会中奖，我便买通同事，把他记得的往事说成跟踪证据，打算甩开他，独占手里的彩票。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_080",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1278"
+      }
+    ]
+  },
+  {
+    "id": "H152",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "替朋友开脱",
+    "surface": "我喝多了，在桥上骑车撞了人。朋友说人死了，还答应帮我保密。被警察问起时，我把责任全揽下来，朋友先走了。后来法医证明确实撞过，警察却抓回了我那位朋友，又带回一个长得很像我的人。",
+    "answer": "朋友早就想替和我长得像的同伙找个替罪羊。那晚我撞上的人已经遇害，我却以为朋友在帮我，反过来替他开脱。法医发现死者生前受过多次撞击，和我只撞了一次的说法对不上。还有人看见案发前有人带着大袋子上桥，警方循线抓到了两人。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 闲来为风《你干的》",
+        "url": "https://ltda.wikidot.com/soup-331"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H153",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "撤回的差评",
+    "surface": "丈夫突然性情大变，妻子怀疑他被附身，买了把桃木剑挂在家里。丈夫没变，妻子倒一天比一天虚弱。她丢掉剑，给了差评。卖剑的道士带着原来的剑上门一趟，她就撤了差评。",
+    "answer": "夫妻俩原先都被附身。丈夫先得到护身佛珠，恢复了正常，妻子反倒觉得他变了。桃木剑一直在压制妻子身上的邪物，所以难受的是她。道士上门给妻子驱了邪，她才明白自己弄错了人。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《桃木剑的差评》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/haunted-review.json"
+      },
+      {
+        "label": "瑞颜（RuiYanRY）《聊斋 · 道士消评记》",
+        "url": "https://ltda.wikidot.com/soup-580"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H154",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "作家的生日礼物",
+    "surface": "我给最喜欢的恐怖小说家过完生日，心满意足地回了家。等他也回到自己家时，我却吓得崩溃了。",
+    "answer": "我有偷窥的癖好，送给作家的笔里藏着摄像头。他回家后取出礼物，我从画面里看到了遇害者的遗骸。他书里那些逼真的凶案写的是他自己的经历。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_012",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L123"
+      }
+    ]
+  },
+  {
+    "id": "H155",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "一张结婚证",
+    "surface": "他终于看见了女友的结婚证。他笑出了声，女友却哭了。那个曾经极力反对他们交往的“父亲”，已经死在他手里。",
+    "answer": "女友和年长的丈夫一直假扮父女行骗。这回她真的动了情，便把夫妻间的亲密举动说成“父亲”对自己的侵犯，诱使男友杀了丈夫。男友从结婚证上认出死者，才发现自己被利用，气极反笑。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_119",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1707"
+      }
+    ]
+  },
+  {
+    "id": "H156",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "包裹里的老鼠",
+    "surface": "他拆开完好的包裹，里面只有一只死老鼠。警方查明，寄件人最希望的是老鼠能活着逃走。",
+    "answer": "寄件人本该寄来珠宝，却想把珠宝私吞。他指望活老鼠在途中咬破盒子逃走，好把珠宝丢失归咎于包装破损。老鼠死在盒里，骗局也就败露了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 105",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L632"
+      }
+    ]
+  },
+  {
+    "id": "H157",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "河神选亲",
+    "surface": "村里年年给河神送新娘。这回姑娘竟平安回村，带话说河神是个女子，以后不用再献祭了。几天后，她的遗体被送回河中。随后一个男人溺亡，河上传来愤怒的男声，要所有女子到祠堂等河神亲自挑选。结果几十名女子从此踏上了回乡的路。",
+    "answer": "如今的河神曾是被拐来献祭的姑娘。她杀死旧河神后接任，失去了前世记忆，多年来一直暗中救人。村民不信这次传话的姑娘，一名男子害死了她。那人认出了河神，唤回了她的记忆。她惩罚凶手，又假扮村民心目中的男河神，让全村女子有机会聚在一起。等官兵赶来，她已查明哪些人是被拐来的，终于能送她们回家。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 纠卡joka《河神》",
+        "url": "https://ltda.wikidot.com/soup-313"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H158",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "差五分钟",
+    "surface": "午夜前五分钟上车的男人，接连猜中了几位乘客的年龄。他问一位老太太是不是六十九岁，老太太笑道：“还得再等五分钟。”他顿时脸色煞白。",
+    "answer": "他看得见别人去世时的年龄。车上几个人的数字竟全和当下的岁数相符，老太太的数字则要到午夜才对得上。他担心这些人会在同一场列车事故中丧生，而他自己也在车上。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_020",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L211"
+      }
+    ]
+  },
+  {
+    "id": "H159",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "戒指上的秘密",
+    "surface": "我在一个奇怪的地方醒来，总有一只戴着眼熟戒指的大手伸进来。身边答应救我的人一个个没了声息。外面传来警笛声，女友把选择权交给了我。最后，我把手揣进口袋，跟着警察走了。",
+    "answer": "女友能把人缩小，藏进大衣口袋，再一个个吃掉。发现秘密后，我也被她缩小、抹去记忆，才会只认得她手上的戒指。她舍不得吃我，又把我恢复原样。警察围住房子时，她缩小了自己，让我决定她的生死。我选择把她藏进口袋，装成获救的受害者带她离开。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 许愿《口袋》",
+        "url": "https://ltda.wikidot.com/soup-525"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H160",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "我替你保密",
+    "surface": "下班时撞见同事和一个男人逛商店。第二天我又遇见他，托他转告同事：“昨天的事我会保密。”晚上，家里静得出奇。直到进了浴室，我才明白那句话闯了多大的祸。",
+    "answer": "我以为自己撞见了同事的秘密约会。其实男人昨晚已杀害了她。我主动说要保密，反倒让他发现有人见过他们在一起。他跟到了我家。我在浴缸里发现父母的遗体时，他也在屋里等我。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_083",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1311"
+      }
+    ]
+  },
+  {
+    "id": "H161",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "停在十点的表",
+    "surface": "十点，她死了。十点，我发现她。十点，其他人也赶到了。手表没坏。重来一次，只剩我们两个，我假装没看见她死去，仍是十点。第三次，她成了我，她还活着。十点零一分，她却主动离开了。十点零二分，我不断道歉。",
+    "answer": "爱人死在上午十点。我研究如何在脑海里重建人格，尝试让她在我意识中复活。第一次给她许多同伴，第二次只留下我们俩，记忆都停在她死去的那一刻。第三次我让她成为我自己，她终于能独立做决定。她选择删去自己，劝我继续生活。我才明白一直是我舍不得放手。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 江橘_zoe107《重塑1》",
+        "url": "https://ltda.wikidot.com/soup-497"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H162",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "木马上的争论",
+    "surface": "两个孩子坐在旋转木马上比爸爸。一个说爸爸牌打得好，骑马也厉害。另一个说爸爸赚钱多，力气大到能托起这整座木马。两人说的其实是同一场悲剧。",
+    "answer": "第一个孩子的父亲欠了赌债，借钱被拒后杀了第二个孩子的父亲。一个孩子目睹父亲骑压在朋友身上，当成了骑马。另一个见父亲被埋在院里，那里后来又建起木马，便以为爸爸正在下面托着他们。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_100",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1498"
+      }
+    ]
+  },
+  {
+    "id": "H163",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "少年抢走的笔",
+    "surface": "围城三个月，和尚靠一支笔养活了城里的人。援军赶到后，他只画了一个人，就害死了将军和不少百姓。多年后，老兵请他画已故的战友，和尚答应了。少年抢走他手里的笔，画了几下却大失所望。",
+    "answer": "神笔画什么，什么就会成真。和尚曾画出粮食和水救人。将军逼他画一支无敌的军队，第一个纸兵站起来就失控了，酿成惨剧。老兵只想留一幅画像作纪念，特地带来了自己的普通画笔。少年抢错了笔。听说许多人连活也不干了，只等神笔来替他们解决难处，和尚回寺封存了神笔。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 朝夕_gnoh《神笔》",
+        "url": "https://ltda.wikidot.com/soup-959"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H164",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "断断续续的预言",
+    "surface": "童年时，巫师让我听见未来自己的声音。好几道声音叠在一起，我只听清了“不要原谅他”。我照做了，父亲、姐姐和爱人先后丧命。后来我又站到了童年的仪式上，才听懂那句话。",
+    "answer": "我报复了施暴的父亲，又因误会害死姐姐和爱人。悔恨中我求巫师让我永远受罚，她便让我重过这一生。仪式中响起的是我在不同年纪的悔恨。“不这样就保护不了家人”“要是给姐姐一次机会”“原来他真的爱我”“谅解我吧”“他指的是我吗”……我只听清每句开头的一个字，把它们误当成了预言。到头来我无法原谅的是自己。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 朝夕_gnoh《不要原谅ta》",
+        "url": "https://ltda.wikidot.com/soup-043"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H165",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "三连中的陌生人",
+    "surface": "连续三周，一个陌生人都在赛前发邮件告诉我哪支队会赢，三场全中。每封信只写一个结果。他根本不懂比赛，却早就料到会有我这样的收件人。",
+    "answer": "第一场，他给两批人发了相反的预测。比赛结束，他只留下收到正确结果的那批人，再分两组发下一场的预测。如此重复，我刚好是一直留下的少数人之一。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《连续猜中的陌生邮件》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/lucky-prophet.json"
+      },
+      {
+        "label": "Chess960 / Stratos《Predicting the future?》",
+        "url": "https://puzzling.stackexchange.com/questions/97732/predicting-the-future"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H166",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "最后的火柴",
+    "surface": "寒夜里，卖火柴的女孩终于暖和了。她说能点的“火柴”越来越少，眼前浮现的也不再是美食或亲人，而是广场上一具被处刑的尸体。",
+    "answer": "女孩卖不出火柴，也无处避寒。小小的火光转瞬即逝，她后来竟靠点燃附近的木屋取暖，能烧的房子越来越少。她最终因连续纵火被处死，火光里那具尸体预示的正是她自己的结局。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_082",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1300"
+      }
+    ]
+  },
+  {
+    "id": "H167",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "窗内的牌局",
+    "surface": "我从窗外经过，看见两个死人和一副牌。两人临死前还赌了一局，赢的那个先死了。",
+    "answer": "我潜水时经过一艘沉船的舷窗。船下沉时，两人都不愿慢慢溺死，可只有一人能先结束生命。他们打牌决定谁有这个选择，输家最后溺亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 1",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L8"
+      }
+    ]
+  },
+  {
+    "id": "H168",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "三轮读心术",
+    "surface": "甲出门后，我指一样东西给乙看。甲回来后，乙依次问物品名。头一轮是杯子、钢琴、钥匙，第二轮是勺子、花瓶、冰山、手表，第三轮是椅子、盘子、杯子、床、硬币。乙提到的物品中，只有钢琴、冰山和床不在屋里。甲每次都能在乙念到正确答案时叫停，恰好都停在了最后一个词上。",
+    "answer": "两人说好了暗号。乙先念几个屋里有的东西，再念一个屋里没有的，接着就报出我选的物品。甲只要等钢琴、冰山或床这样的词出现，下一个就能叫停。",
+    "sources": [
+      {
+        "label": "Soupbase 中文题库 · 《读心术的上一件东西》",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/puzzles/zh/absent-object.json"
+      },
+      {
+        "label": "Donbhupi / Rand al'Thor《Reading minds can be easy》",
+        "url": "https://puzzling.stackexchange.com/questions/9827/reading-minds-can-be-easy"
+      },
+      {
+        "label": "原作署名与修订记录",
+        "url": "https://github.com/spoonnotfound/soupbase/blob/b36c2da267023e6c580b1238edb787f3d4c99fb6/content/LICENSE.md"
+      },
+      {
+        "label": "本题采用 CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "H169",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "看台上的誓言",
+    "surface": "在警校的看台上，老周和老江曾发誓一起惩恶。后来老周劝老江接了个差事，又在小巷里故意放走了他。再见面，老周亲手给他戴上手铐，立功升了职。老江说，有罪的何止我一个。",
+    "answer": "耿直的老江在队里处处受排挤，上级让老周劝他去黑帮卧底。老江越陷越深，手上沾了人命，连无辜者也没能幸免。老周多次申请让他撤回来，都没得到回应，才在巷子里放了他一马。收网时老江被捕，后来被判死刑。老周靠这次行动得到了一直想要的地位，也背弃了两人当初的誓言。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 妄想摘星辰_WXmirage《殊途》",
+        "url": "https://ltda.wikidot.com/soup-620"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H170",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "相同的供词",
+    "surface": "命案的凶手肯定是兄弟俩中的一个。两人先后受审，另一人每次都出庭作证，说出了对方最想听的话。",
+    "answer": "每次作证的人都承认自己才是凶手，还能说出案发细节。两份供词相互矛盾，现有证据又分不出真假，故事里两人都没被判犯下这宗命案。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 50",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L302"
+      }
+    ]
+  },
+  {
+    "id": "H171",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "井里的我",
+    "surface": "我一直否认自己杀过人。后来警察听见我说“走在路上，看到一个井盖。井里躺着我的尸体”。我明明还活着，这句话却成了指认我的重要线索。",
+    "answer": "在这个世界，警方能把死者的记忆传给嫌疑人。我在催眠中把自己当成了死者，却还记得自己作案时把遗体藏在井里。两个身份的记忆重叠，我脱口说出了本想隐瞒的细节。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 哇袄袄袄袄_Woahhhh《井盖》",
+        "url": "https://ltda.wikidot.com/soup-423"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H172",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "天花板安静了",
+    "surface": "出租屋顶上常传来老鼠爬动似的窸窣声，我一直睡得很好。房东交了女友，响声停了，我反而夜夜失眠。后来他来修了一趟电路，我终于又能睡着了。",
+    "answer": "我早知道房东常在天花板上方偷看我。被人注视竟让我觉得安心。他恋爱后不再来了。我趁他来修电路时害死了他，让他永远留在原来的位置，仿佛仍透过小孔看着我。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_016",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L167"
+      }
+    ]
+  },
+  {
+    "id": "H173",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "同一句谢谢",
+    "surface": "多年前，我读完一个故事，在下面留了一句“一直以来，谢谢你了”。后来，同样的话出现在她书桌旁的便签上。她已经去世，可新发表的故事依然署着她的名字。",
+    "answer": "我高考失利，一度想放弃生命。她喜欢给悲剧续写好结局，其中一篇让我重新有了希望。我留言道谢时，她已身患绝症，那句话让她决定继续写。我去见她，陪她走到生命尽头。便签上的话是她留给我的。后来我接过她的笔，沿用她的笔名，继续替悲剧写下好结局。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · Alice in Reality_YimiQ《双声独白》",
+        "url": "https://ltda.wikidot.com/soup-808"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H174",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "送不出去的信",
+    "surface": "山路上出了意外，我和同伴失散了，车里的蜀锦还在。老人想拿一沓薄纸换我的货，我没答应。他请我吃饭，后来我学会当地话，读了本讲一千多年前往事的小说。读完我哭了，把随身的密信交给了他。",
+    "answer": "我原是蜀国的探子，扮成商人送信。山体滑坡让同伴死伤惨重，我却连人带车来到了现代。老人是博物馆馆长，拿的是钞票。我从《三国演义》里得知丞相早已去世，密信再也送不到了，便把它当作文物捐给了馆长。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 绫若羽_LingRuoYu《蜀锦》",
+        "url": "https://ltda.wikidot.com/soup-495"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H175",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "岸边的半瓶可乐",
+    "surface": "上司的儿子在河里溺亡，岸上只留着半瓶可乐。听说孩子死了，我并不意外。听见死因是溺水，我却愣住了。",
+    "answer": "我想报复一直骚扰我的上司，对他的孩子下了毒手。孩子喝过可乐倒在岸边，我以为他已经死了。丈夫担心我出事，一路跟来，也误以为孩子已死。他想替我掩盖罪行，反倒让还活着的孩子溺死在了河里。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_136",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1894"
+      }
+    ]
+  },
+  {
+    "id": "H176",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "另一边的病房",
+    "surface": "在小镇住了很久，朋友说，被车撞了就能去另一个世界。我果然挨了一撞。再睁眼，自己躺在病床上，离上一次车祸才过去几天。朋友们却永远回不来了。",
+    "answer": "我第一次遇车祸后陷入昏迷，意识来到小镇。镇上的人要么正在昏迷，要么已经去世。在镇里死一次，身体还活着的人就能醒来。那些已死的朋友永远出不去，却一直用这个办法送新人回家。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · Spar.ow《撞！大！运！了！》",
+        "url": "https://ltda.wikidot.com/soup-161"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H177",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "师父的偏爱",
+    "surface": "师父偏爱一个新来的弟子，给他施了护身咒，说他哪怕粉身碎骨也能复活。后来弟子故意传了假消息，害死师父，如愿继承了师父的衣钵。结果占了便宜的却是师父。",
+    "answer": "宗门里的师父会在死后占据亲传弟子的身体。护身咒保的是师父为自己挑好的下一副身躯。弟子一心想提前继承师父的一切，反倒让师父更早取代了自己。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 一粒兔籽《衣钵》",
+        "url": "https://ltda.wikidot.com/soup-271"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H178",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "中断的广播",
+    "surface": "他开车听着收音机。熟悉的声音突然中断，他就知道自己犯下的命案瞒不住了，随后自尽。",
+    "answer": "他是电台主持人，案发时本应在做直播。他预先录好节目，想让听众以为他一直在播音室。录音中途停了，他却无法马上接上，所谓的不在场证明露出了破绽。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 224",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L1346"
+      }
+    ]
+  },
+  {
+    "id": "H179",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "田间的稻草人",
+    "surface": "深夜开车经过乡下，他肚子疼，从副驾驶那摞纸里抽了几张，走进田里。他望着田间的“稻草人”先笑后哭。第二天，他也死了。",
+    "answer": "纸上印的是失踪妻子的寻人启事，他一直开车到处张贴。半路内急进了田地，忽然认出妻子，才高兴了一瞬，就看清她早已遇害，被人摆成稻草人的模样。悲痛之下，他第二天结束了自己的生命。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_134",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1872"
+      }
+    ]
+  },
+  {
+    "id": "H180",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "第三声呼喊",
+    "surface": "第一次，男孩说狼来了，大家四下张望。第二次，他指着狼，大人却说他认错了。第三次，他迟疑地问：“那是狼吗？”接着只剩一声惨叫。",
+    "answer": "狼头一回只是来探路，第二回又扮成牧羊犬。男孩两次都认对了，却被村里人当成爱撒谎的孩子，渐渐连自己都不敢信。狼第三次来时，他死在了狼口下。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_054",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L992"
+      }
+    ]
+  },
+  {
+    "id": "H181",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "等你来接我",
+    "surface": "为了试探暗恋的人是否在意我，我和朋友们约他玩一次试胆游戏。他没进屋，也答应第二天来接我们。几天后，朋友们相继死去。我明明能离开，却一直等到自己也没了命。",
+    "answer": "他怕黑，留在外面保管鬼屋钥匙，却意外身亡。迟迟等不到他，我一直瞒着身上还有备用钥匙的事。等朋友们开始倒下，我更怕开门就会暴露自己本来能救大家，只盼他能回来。最后所有人都死了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_104",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1542"
+      }
+    ]
+  },
+  {
+    "id": "H182",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "只能带走一分钟",
+    "surface": "有人答应送我回到出生那天，但只准带走一分钟的记忆。我赶紧念出四个人的名字，还有三场死别的时间、地点。对方打了个响指，我心想，我怎么又回来了？奇怪，我为什么要说“又”？",
+    "answer": "父母为救我死于火灾，收留我的大姐姐为救我死于泥石流，妻子患重病后也离世了。我把这些事全念进那一分钟，以为从头来过就能救下他们。其实我自己也早已死去，一直困在执念里，反复重演这一生。每次我都只记得要救谁，忘了自己早已试过无数次。只有接受过去，才能离开这个循环。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 锅里熬咸鱼_xiangu《回轮 · 解脱结局》",
+        "url": "https://ltda.wikidot.com/soup-711"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H183",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "画家的胜利日",
+    "surface": "人类宣布战胜人工智能的那天，我在战火中出生，整座医院只有我活了下来。长大后我当了画家，对色彩格外敏感。查清亲生父母身份的那一刻，我忽然分不清红绿了，也开始怀疑那场战争究竟是谁赢了。",
+    "answer": "父母都分不清红绿，按他们的遗传资料，我本来也该如此。我怀疑人类早已战败，幸存者一直生活在人工智能模拟的世界里。我刚出生就失去了父母，系统缺少我的身世资料，让我一直能分辨红绿。等我查清身世，系统也得到了缺失的信息，当场修正了我的视觉。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 瑞颜_RuiYanRY《唯一漏洞》",
+        "url": "https://ltda.wikidot.com/soup-693"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H184",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "借一天",
+    "surface": "妈妈一直最喜欢“妹妹”。可妈妈这次拼命救回的那个“妹妹”，把原本属于我的一切都拿走了。",
+    "answer": "我才是双胞胎中的妹妹。妈妈靠一条项链认我。姐姐知道第二天要去游泳，也料定出事时妈妈会先救我，便提前借走项链，故意让两人一起遇险。妈妈认错了人，救起姐姐，我却溺亡了。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_026",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L277"
+      }
+    ]
+  },
+  {
+    "id": "H185",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "年年有恶龙",
+    "surface": "每年，村长都会派一位勇者去四位神明那里领取祝福，再回来找他，最后出发讨伐恶龙。输了的人葬身荒野，赢了的人接替村长。可无论前一年谁赢，下一位勇者出发时，恶龙总会如约而至。",
+    "answer": "村长和四位神明所在的五个地点，正好是一个巨大召唤阵的五个角。勇者依次走访，最后回村，恰好走完召唤恶龙所需的路线。哪怕上一个勇者已经杀死恶龙，下一个勇者也会亲自把它召回来。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 纬度0_latitude0《勇者斗恶龙谭》",
+        "url": "https://ltda.wikidot.com/soup-281"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H186",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "一样的伤痕",
+    "surface": "哥哥带着脸上的伤回来，我气得发抖。夜里，我脸上也多了道一模一样的伤。滴答，滴答。从今往后，哥哥再也不会受伤了。",
+    "answer": "我们是长相一样的双胞胎，却约好在外人面前只做一个人，轮流出门。哥哥故意弄伤脸，我想接着用同一身份，就得留下相同的伤痕。我们都恨透了这种日子。那晚滴下的是血，我杀了哥哥，独占了这个身份。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_141",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1949"
+      }
+    ]
+  },
+  {
+    "id": "H187",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "上岸的陌生人",
+    "surface": "男人从海里爬上岸。渔夫只问了一句他是谁，听见真实姓名和身份后，便为了全岛人的安宁杀了他。",
+    "answer": "他是好战的王子，先前和国王一起在海战中失踪。国王已死，摄政者给海岛带来了和平。渔夫认出归来的王位继承人，怕他重新挑起战乱。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 56",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L338"
+      }
+    ]
+  },
+  {
+    "id": "H188",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "他走出画面后",
+    "surface": "昨天我在视频里向他抱怨和好友吵架。今天他说去过我的大学，接着站起身，让我看清了身后的人。我刚抓起手机，他便走出画面。几秒后，我家的门铃响了。",
+    "answer": "他是我做线上陪聊时认识的客人，从闲聊中得知我在哪儿上学。他让开的那一刻，我看见了好友的遗体。他发现我要报警就离开房间。镜头正对我家大门，我从屏幕里看到他已经站在门口按铃。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_106",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1564"
+      }
+    ]
+  },
+  {
+    "id": "H189",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "电话亭外的水桶",
+    "surface": "电话听筒悬在半空，两侧玻璃都向外碎了。男人倒在电话亭里，双臂受伤，失血而死。亭外有根长竿和一只桶。",
+    "answer": "他刚钓完鱼，竿是钓竿，桶里装着水和鱼。打电话吹嘘收获时，他下意识地张开双臂比划鱼的长度，忘了两边就是玻璃。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 111",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L668"
+      }
+    ]
+  },
+  {
+    "id": "H190",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "一根绳子两条命",
+    "surface": "一个人纵身跃下，另一个人留在原地。跳下去的人已经平安到了低处，两个人却都死在了一堆木头旁。",
+    "answer": "他们在木桥上蹦极。绳子在最低处绷紧，木桥承受不住，塌了。跳的人此时已接近地面，却被落下的木料砸死，留在桥上的人也随桥坠亡。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 27",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L164"
+      }
+    ]
+  },
+  {
+    "id": "H191",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "许愿娃娃",
+    "surface": "一位老婆婆送我一个能实现心愿的娃娃，嘱咐我走到哪儿都得带着它，还说千万别让它碰水。我的愿望果然一一成真，最后我却栽在它手里。",
+    "answer": "我嫉妒闺蜜和我喜欢的人走得近，出游遇险时丢下重伤的她独自逃走，她没能活下来。她家人找不到证据，便请人送来藏有录音设备的娃娃，还暗中替我实现愿望。我渐渐什么都跟娃娃说，连当日的真相也被录了下来。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_005",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L46"
+      }
+    ]
+  },
+  {
+    "id": "H192",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "晚饭的温度",
+    "surface": "回到家，男人尝了一口晚饭，马上想报警。摸到电话时，他忽然想起刚才那一口菜的温度，明白自己已经晚了一步。",
+    "answer": "男人看不见，妻子每天都给吃素的他做饭。今天妻子没有应声，桌上却全是肉。他怀疑屋里进了人。菜还热着，做饭的人恐怕没走。杀害妻子的凶手果然就坐在旁边看着他。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_060",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1058"
+      }
+    ]
+  },
+  {
+    "id": "H193",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "一盘好鱼",
+    "surface": "独居的老人死在家里，桌上还有没吃完的鱼。他收养的流浪猫也一只没活下来。邻居送来这份食物时，明明只说是给猫的。",
+    "answer": "邻居嫌猫又吵又臭，送来的鱼有毒，谎称快坏了，只能喂猫。拮据的老人觉得鱼很新鲜，自己吃了，中毒身亡。猫被困屋中，饿极了啃食主人的遗体，也相继死去。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_129",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1817"
+      }
+    ]
+  },
+  {
+    "id": "H194",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "最后一个孩子",
+    "surface": "“站累了吧？小静和小朱已经先走了。你还想回去看一眼？好，我陪你。那儿明明有那么多孩子，你却一直没法和他们玩。快走吧，再晚就没位置了。到啦，睡一觉，往后的路就得你自己走了。”这个人正把孩子送去哪儿？",
+    "answer": "说话的是死神。三个孩子在同一桩连环命案中遇害，遗体一直藏在一所特殊学校的墙、柱子和大镜子里。他们的魂看得见其他孩子，却没法加入。如今凶手落网，遗体也被找到，死神正送最后一个孩子去投胎。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 江橘_zoe107《跟我走吧》",
+        "url": "https://ltda.wikidot.com/soup-447"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H195",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "牵错的红线",
+    "surface": "老婆婆答应让心上人永远爱我。她从我头上取走几根头发，我一点都没觉得疼。男孩喝下她给的药水，第二天却死在墓地。",
+    "answer": "药水让人爱上那几根头发的主人。我当时戴着假发，婆婆取走的头发来自一名刚去世的女子。男孩受魔法牵引，追随那名女子而去。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_012",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L530"
+      }
+    ]
+  },
+  {
+    "id": "H196",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "帮忙修车的人",
+    "surface": "卖白菜的小个子蹬不动三轮车，老李上前帮忙，还得了一瓶水。两人刚刚有说有笑，老李突然扑上去和他扭打。路人纷纷拉偏架，催菜贩快走。老李从怀里掏出一样东西，大家这才知道该追的是谁。",
+    "answer": "老李掏出的是警官证。他正在追查一连串失踪案，菜贩正是凶手，专挑热心帮忙的高大男人下手。老李察觉自己遭到暗算，想抓住菜贩，却被路人误以为在欺负弱小。众人协助抓到菜贩后，警方找到了失踪者的遗骸。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · @Larel《一无所有》",
+        "url": "https://ltda.wikidot.com/soup-309"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H197",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "山路上的印记",
+    "surface": "我在盘山公路的一头被车撞倒，死亡地点却在山的另一头。两地之间的每一道弯，都留下了我的血迹。发生了什么？",
+    "answer": "货车撞倒了早起上学的我。司机误以为我已死，把我带上车驶向山那边的湖。一路颠簸，血从车厢滴上公路，后车发现异常报了警。到了湖边我才醒来，司机怕我认出他，又将我杀害。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_079",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L1267"
+      }
+    ]
+  },
+  {
+    "id": "H198",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "几天也不肯等",
+    "surface": "医生说他只剩几天可活。一个素不相识的富家子弟却连这几天也不愿等，提前害死了他。",
+    "answer": "病人答应去世后捐出器官，等待移植的正是富家子弟的父亲。儿子急着继承财产，害死捐赠者并让器官无法使用，断了父亲获救的希望。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 123",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L740"
+      }
+    ]
+  },
+  {
+    "id": "H199",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "没接住的出租车",
+    "surface": "他正坐着看报，忽然听到一声脆响。他后悔自己没能及时接住那辆出租车，后来绝望地自尽了。",
+    "answer": "他手头拮据，准备卖掉收藏中最值钱的出租车模型。清理后没放稳，模型从桌上滑下摔碎了，最后的指望也没了。",
+    "sources": [
+      {
+        "label": "LatEval · 英文题库 · ID 86",
+        "url": "https://github.com/THUKElab/LatEval/blob/1d36f364181f81a1f23e428d9ccd087a32f1b21b/data/english.json#L518"
+      }
+    ]
+  },
+  {
+    "id": "H200",
+    "difficulty": "hard",
+    "kind": "变格",
+    "title": "没有署名的贺礼",
+    "surface": "茶铺老板娘几句话，勾起行商的贪念，劝走井边想帮忙的路人，惹得妻子疑心丈夫，又挑拨了两个同窗。偏偏有个穷书生受人欺负时，她亲自出头。书生考中进士，收到一串无名的红豆手串。街坊还记得那些惨事，却连这条街上开过茶铺都不记得了。",
+    "answer": "老板娘是恶鬼的女儿，能放大人的私心。行商拐卖人口入狱，路人没拦的孩子落井身亡，夫妻争吵酿成命案，同窗也因一方陷害另一方丢了功名。只有穷书生始终心存善意，她渐渐爱上了他。父亲发现后，她为免书生遭殃，抹去了自己在人间的一切痕迹，连书生也忘了她。她只留下一串寄托相思的红豆。",
+    "sources": [
+      {
+        "label": "小乌龟侦探社 · 妄想摘星辰_WXmirage《无题》",
+        "url": "https://ltda.wikidot.com/soup-624"
+      },
+      {
+        "label": "本题采用 CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  {
+    "id": "H201",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "姐姐挑的裙子",
+    "surface": "平常都是妈妈帮我挑衣服。那天她忙，姐姐替我选了一条小红裙。我穿着它去上学，当晚就有人死了。",
+    "answer": "妈妈和我的老师私下交往，约好我穿红裙上学就表示爸爸当晚不在家。姐姐对此一无所知。老师照常来找妈妈，撞见了在家的爸爸，被爸爸杀死。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · TurtleSoup · ts_022",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L233"
+      }
+    ]
+  },
+  {
+    "id": "H202",
+    "difficulty": "hard",
+    "kind": "本格",
+    "title": "甜汤",
+    "surface": "晚饭时，爸爸抱怨妈妈做的汤太甜。当天夜里妈妈死了，又过了几天，爸爸也死了。玛丽原本只想知道父母谁背叛了这个家。",
+    "answer": "玛丽在厨房发现毒药，怀疑父母中有人想害死另一半，便悄悄把药换成了糖。听见爸爸嫌汤甜，她认定妈妈想害爸爸，杀了妈妈。几天后她才发现，原来爸爸早就想除掉妈妈，察觉她换了糖，故意借她的手如愿。玛丽又杀了爸爸。",
+    "sources": [
+      {
+        "label": "夕小语社区题库 · SoupAI · sa_026",
+        "url": "https://github.com/Xiyuuu2333/astrbot_plugin_xiaoyu_soup/blob/2a1d4ce60fefc09dc4d19bddd8d80294adfa3f02/community_puzzles.json#L684"
+      }
+    ]
   }
 ]
