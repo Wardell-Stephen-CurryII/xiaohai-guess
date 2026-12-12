@@ -1,4 +1,4 @@
-// 真心话 / 大冒险抽卡：随机出题、不重复，抽完一轮再重新开始。纯函数，便于测试。
+// 抽卡小游戏共用的随机抽题逻辑。用题目文字或固定编号记录进度。
 
 import { shuffle, type Rng } from '../game/wordDeck'
 
@@ -18,7 +18,7 @@ export interface Drawn {
   spicy: boolean
 }
 
-function pickFrom(pool: string[], seen: string[], avoid: string | null, rng: Rng): { text: string; seen: string[] } {
+export function pickFrom(pool: string[], seen: string[], avoid: string | null, rng: Rng): { text: string; seen: string[] } {
   const poolSet = new Set(pool)
   let kept = seen.filter((x) => poolSet.has(x))
   let unseen = pool.filter((x) => !kept.includes(x))

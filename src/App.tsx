@@ -12,6 +12,7 @@ import { applyPalette } from './profile/applyPalette'
 // 调试页、小游戏按需加载，不影响猜词游戏本身
 const DebugPage = lazy(() => import('./pages/DebugPage'))
 const TruthOrDarePage = lazy(() => import('./pages/TruthOrDarePage'))
+const TurtleSoupPage = lazy(() => import('./pages/TurtleSoupPage'))
 const LinkPage = lazy(() => import('./pages/LinkPage'))
 const Match3Page = lazy(() => import('./pages/Match3Page'))
 
@@ -58,7 +59,21 @@ function Game({ hash }: { hash: string }) {
 
   useEffect(() => applyPalette(view.look.palette), [view.look.palette])
 
-  // 小游戏：真心话 / 大冒险（连连看、消消乐上线后在这里加路由，见 src/minigames/registry.ts）
+  // 小游戏
+  if (state.phase === 'home' && (hash === '#soup' || hash === '#soup/answer')) {
+    return (
+      <Suspense fallback={null}>
+        <TurtleSoupPage
+          progress={g.soup}
+          onChange={g.updateSoup}
+          answerRoute={hash === '#soup/answer'}
+          onReveal={() => go('#soup/answer')}
+          onBack={() => go('')}
+        />
+      </Suspense>
+    )
+  }
+
   if (state.phase === 'home' && (hash === '#truth' || hash === '#dare')) {
     return (
       <Suspense fallback={null}>

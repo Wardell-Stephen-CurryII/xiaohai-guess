@@ -39,6 +39,10 @@
   transform: scale(0.98);
 }
 
+.more-game:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .more-game.soon {
   filter: grayscale(0.85);
   opacity: 0.6;
@@ -95,4 +99,15 @@
   top: 2.8rem;
   font-size: 1.15rem;
   transform: rotate(-14deg);
+}
+
+@media (max-width: 374px) {
+  .more-game {
+    padding: 0.7rem;
+  }
+
+  .more-game-art {
+    transform: scale(0.76);
+    transform-origin: top right;
+  }
 }

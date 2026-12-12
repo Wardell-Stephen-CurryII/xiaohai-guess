@@ -6,6 +6,7 @@ import { DEFAULT_SETTINGS, DURATIONS_SEC, type SeenMap, type Settings } from '..
 import { newProfile, parseProfile, parseVip } from '../profile/profileData'
 import type { Profile, VipState } from '../profile/types'
 import type { SeenPrompts } from '../minigames/promptDeck'
+import type { Difficulty } from '../minigames/difficulty'
 import { MATCH3_LEVEL_SET } from '../minigames/match3/levels'
 import { LINK_LEVEL_SET } from '../minigames/link/levels'
 
@@ -26,12 +27,19 @@ export interface TodData {
   seen: { truth: SeenPrompts; dare: SeenPrompts }
 }
 
+export interface SoupData {
+  difficulty: Difficulty
+  currentId: string | null
+  seen: Record<Difficulty, string[]>
+}
+
 export interface StoredData {
   settings: Settings
   seen: SeenMap
   profile: Profile
   vip: VipState | null
   tod: TodData
+  soup: SoupData
   minigames: MiniGameProgress
 }
 
@@ -80,6 +88,18 @@ function parseTod(v: unknown): TodData {
   return { spicy: v.spicy === true, seen: { truth: pair(seen.truth), dare: pair(seen.dare) } }
 }
 
+function parseSoup(value: unknown): SoupData {
+  const data = isRecord(value) ? value : {}
+  const difficulty = data.difficulty === 'medium' || data.difficulty === 'hard' ? data.difficulty : 'easy'
+  const seen = isRecord(data.seen) ? data.seen : {}
+  const ids = (list: unknown) => [...new Set(strList(list))]
+  return {
+    difficulty,
+    currentId: typeof data.currentId === 'string' ? data.currentId : null,
+    seen: { easy: ids(seen.easy), medium: ids(seen.medium), hard: ids(seen.hard) },
+  }
+}
+
 export function defaultMiniGames(): MiniGameProgress {
   return { link: { set: LINK_LEVEL_SET, cleared: [] }, match3: { set: MATCH3_LEVEL_SET, stars: {} } }
 }
@@ -101,7 +121,7 @@ function parseMiniGames(v: unknown): MiniGameProgress {
 }
 
 export function defaultData(rng: () => number = Math.random): StoredData {
-  return { settings: { ...DEFAULT_SETTINGS }, seen: {}, profile: newProfile(rng), vip: null, tod: defaultTod(), minigames: defaultMiniGames() }
+  return { settings: { ...DEFAULT_SETTINGS }, seen: {}, profile: newProfile(rng), vip: null, tod: defaultTod(), soup: parseSoup(null), minigames: defaultMiniGames() }
 }
 
 export function loadData(store: KeyValueStore, rng: () => number = Math.random): StoredData {
@@ -112,7 +132,7 @@ export function loadData(store: KeyValueStore, rng: () => number = Math.random):
     if (!isRecord(data)) return defaultData(rng)
     // 版本 1：只有设置和已出词，迁移时保留并新建资料
     if (data.version === 1) {
-      return { settings: parseSettings(data.settings), seen: parseSeen(data.seen), profile: newProfile(rng), vip: null, tod: defaultTod(), minigames: defaultMiniGames() }
+      return { ...defaultData(rng), settings: parseSettings(data.settings), seen: parseSeen(data.seen) }
     }
     // 版本 2、3 → 4：缺少的部分（真心话大冒险、小游戏进度）用默认值补上，其余原样保留
     if (data.version !== 2 && data.version !== 3 && data.version !== VERSION) return defaultData(rng)
@@ -122,6 +142,7 @@ export function loadData(store: KeyValueStore, rng: () => number = Math.random):
       profile: parseProfile(data.profile, rng),
       vip: parseVip(data.vip),
       tod: parseTod(data.tod),
+      soup: parseSoup(data.soup),
       minigames: parseMiniGames(data.minigames),
     }
   } catch {

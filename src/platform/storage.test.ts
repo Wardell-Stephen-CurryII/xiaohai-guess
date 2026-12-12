@@ -34,6 +34,7 @@ describe('storage', () => {
       profile: { ...newProfile(rng), name: '小嗨', xp: 320 },
       vip: { code: 'ABCD1234EFGH', tier: 'svip' as const, activatedAt: 1, lastVerifiedAt: 2 },
       tod: { spicy: true, seen: { truth: { normal: ['你最近一次撒的谎是什么？'], spicy: [] }, dare: { normal: [], spicy: ['x'] } } },
+      soup: { difficulty: 'hard' as const, currentId: 'H011', seen: { easy: ['E003'], medium: [], hard: ['H011'] } },
       minigames: { link: { set: 2, cleared: [1, 2, 3] }, match3: { set: 2, stars: { '1': 3, '2': 1 } } },
     }
     expect(saveData(store, data)).toBe(true)
@@ -81,6 +82,17 @@ describe('storage', () => {
     const raw = JSON.stringify({ version: 4, minigames: { link: { set: 2, cleared: [3, 1, 'x', 1, -2, 1.5] }, match3: { set: 2, stars: { '1': 2, '2': 9, '3': 'a' } } } })
     const d = loadData(memoryStore(raw), rng)
     expect(d.minigames).toEqual({ link: { set: 2, cleared: [1, 3] }, match3: { set: 2, stars: { '1': 2 } } })
+  })
+
+  it('为旧版存档补上空的海龟汤进度，损坏的字段单独恢复', () => {
+    const old = { version: 4, profile: { name: '小嗨' }, tod: { spicy: true } }
+    const restored = loadData(memoryStore(JSON.stringify(old)), rng)
+    expect(restored.soup).toEqual({ difficulty: 'easy', currentId: null, seen: { easy: [], medium: [], hard: [] } })
+    expect(restored.profile.name).toBe('小嗨')
+    expect(restored.tod.spicy).toBe(true)
+    const soup = { difficulty: 'bad', currentId: 1, seen: { medium: ['M007', 1, 'M007'] } }
+    const data = loadData(memoryStore(JSON.stringify({ ...old, soup })), rng)
+    expect(data.soup).toEqual({ ...defaults.soup, seen: { ...defaults.soup.seen, medium: ['M007'] } })
   })
 
   it('消消乐关卡集更换后，旧的星数清零', () => {

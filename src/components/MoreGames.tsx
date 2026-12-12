@@ -1,4 +1,4 @@
-// 首页「更多游戏」大框：真心话、大冒险可玩；连连看、消消乐敬请期待。
+// 首页「更多游戏」
 
 import type { CSSProperties } from 'react'
 import { MINI_GAMES } from '../minigames/registry'
