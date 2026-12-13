@@ -32,15 +32,13 @@ function SoupAnswerPage({ card, onNext }: { card: SoupPuzzle; onNext: () => void
           <div className="soup-story">
             <h2>{card.title}</h2>
             <p>{card.answer}</p>
-            {card.sources && (
-              <details className="soup-sources">
-                <summary>题目出处</summary>
-                本题据公开题库转述。
-                {card.sources.map(({ label, url }) => (
-                  <a key={url} href={url} target="_blank" rel="noopener noreferrer">{label}</a>
-                ))}
-              </details>
-            )}
+            <details className="soup-sources">
+              <summary>题目出处</summary>
+              本题据公开原题转述。
+              {card.sources.map(({ label, url }) => (
+                <a key={url} href={url} target="_blank" rel="noopener noreferrer">{label}</a>
+              ))}
+            </details>
           </div>
         </article>
       </section>
